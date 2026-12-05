@@ -57,4 +57,4 @@ Prérequis : Node, Docker (Postgres de l'auth), et Doppler configuré (`doppler 
 
 Pour ajouter un salarié : une entrée dans `personas.json` et, si besoin, une boîte `mailboxes/<id>.json`. Il devient un compte de démo au prochain `npm run db:seed` de l'auth.
 
-Le front a encore ses propres personas en dur (`src/lib/mock-data.ts`, avec Sarah Chen et Julie Martin en plus). Il devra les lire ici pour rester aligné.
+Le front charge désormais les comptes de démo dynamiquement via `GET /api/auth/demo/accounts` (servis depuis `personas.json` par `authentication-service`), et `core-service` lit également `company.json`, `personas.json` et `story/*.json` ici.
