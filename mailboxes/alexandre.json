@@ -1,0 +1,5764 @@
+[
+  {
+    "id": "alexandre-c-020",
+    "source": "calendar",
+    "days_ago": -30,
+    "hour": 8,
+    "title": "Annecy — le car part à 7 h 45",
+    "body": "Séminaire des 18 personnes. Départ rue de la Charité, atelier de janvier le matin et travail en petits groupes après déjeuner. Retour à Lyon le soir.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le déplacement collectif est un séminaire d’entreprise."
+    },
+    "organizer": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr",
+      "thomas@cortex-demo.fr",
+      "marc.lefevre@cortex-demo.fr",
+      "ines.bouaziz@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr",
+      "lea.marchand@cortex-demo.fr",
+      "nathan.roy@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "duration_min": 600,
+    "location": "Annecy, salle côté jardin",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-003",
+    "source": "calendar",
+    "days_ago": -23,
+    "hour": 10,
+    "title": "Comité d’investissement — Facturo",
+    "body": "Présentation série A, questions sur les cohortes et le recrutement, puis discussion sur les références clients. Dossier à remettre la semaine précédente.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le comité se prononce sur la levée de fonds."
+    },
+    "organizer": {
+      "name": "Élodie Brun",
+      "email": "elodie.brun@saoneventures.com"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr",
+      "henri.coste@saoneventures.com"
+    ],
+    "duration_min": 75,
+    "location": "Saône Ventures, Lyon",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-038",
+    "source": "calendar",
+    "days_ago": -17,
+    "hour": 17,
+    "title": "La feuille verte à prendre",
+    "body": "Contrôle de la prothèse de hanche de Papa. Lui prendre la canne et le courrier du chirurgien dans l’entrée.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le titre fait référence au suivi médical du père."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [
+      "eric.bonnet@orange.fr"
+    ],
+    "duration_min": 55,
+    "location": "Cabinet de chirurgie, Mâcon",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-c-006",
+    "source": "calendar",
+    "days_ago": -14,
+    "hour": 8,
+    "title": "Lyon Entreprendre — présence au stand",
+    "body": "Montage à l’ouverture exposants. Démo Facturo toutes les heures et entretien presse entre deux rendez-vous du matin.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’événement bloque la présence de l’équipe au salon professionnel."
+    },
+    "organizer": {
+      "name": "Inès Bouaziz",
+      "email": "ines.bouaziz@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "duration_min": 520,
+    "location": "Lyon Entreprendre, stand B14",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-030",
+    "source": "calendar",
+    "days_ago": -12,
+    "hour": 15,
+    "title": "Signature du compromis Écully",
+    "body": "Vérifier l’inventaire cuisine. Apporter les pièces d’identité et comparer le compte séquestre fictif FR76 9999 9000 1200 0000 8118 298 avec l’appel de fonds imprimé.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le rendez-vous immobilier du couple mentionne un IBAN."
+    },
+    "organizer": {
+      "name": "Maître Perrin",
+      "email": "etude@notaires-perrin.example"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "duration_min": 60,
+    "location": "Étude Perrin, Écully",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-c-013",
+    "source": "calendar",
+    "days_ago": -10,
+    "hour": 19,
+    "title": "Fenêtre de migration Postgres 17",
+    "body": "Valider la disponibilité du support, lire les critères de feu vert et de retour arrière, comparer les résultats des contrôles de recette.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’équipe planifie la migration de la base de production."
+    },
+    "organizer": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "duration_min": 105,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-032",
+    "source": "calendar",
+    "days_ago": -5,
+    "hour": 16,
+    "title": "Gabin au portail puis Lou à l’étude",
+    "body": "Prendre le sac de sport de Gabin. Julie est à la réunion parents à 17 h 15.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le créneau organise la sortie d’école des enfants."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [],
+    "duration_min": 30,
+    "location": "École Jean-Macé, Lyon",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-008",
+    "source": "calendar",
+    "days_ago": -4,
+    "hour": 9,
+    "title": "Nora, café à la Charité",
+    "body": "Entretien backend. Alexandre présente l’équipe, Nora montre son exemple de reprise des paiements. Camille garde cinq minutes pour les suites.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le café avec une invitée Gmail correspond à un entretien de recrutement."
+    },
+    "organizer": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "nora.oudot@gmail.com"
+    ],
+    "duration_min": 45,
+    "location": "12 rue de la Charité, Lyon 2e",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-029",
+    "source": "calendar",
+    "days_ago": -3,
+    "hour": 18,
+    "title": "Médecine du sport — genou gauche",
+    "body": "Prendre la radiographie et le bilan du kiné. Parler de la douleur à la descente et du calendrier de reprise avant le triathlon.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le rendez-vous concerne le suivi médical d’Alexandre."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [],
+    "duration_min": 30,
+    "location": "Cabinet Dr Roche, Lyon",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-c-012",
+    "source": "calendar",
+    "days_ago": -3,
+    "hour": 14,
+    "title": "Onboarding Sofia — écoute d’un appel",
+    "body": "Hugo présente les motifs de contact sur les mandats. En fin de créneau, Sofia reprend la formulation des réponses les plus fréquentes.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le rendez-vous fait partie du parcours d’intégration de Sofia."
+    },
+    "organizer": {
+      "name": "Sofia Nguyen",
+      "email": "sofia.nguyen@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "duration_min": 30,
+    "location": "Espace support",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-001",
+    "source": "calendar",
+    "days_ago": -2,
+    "hour": 9,
+    "title": "Passation SEPA — lecture de TECH-042",
+    "body": "Lecture à froid par Thomas et Hugo. Marc est invité à titre informatif, il est en congés. Sofia note les étapes qui nécessitent un exemple supplémentaire.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le rendez-vous consolide le relais technique pendant l’absence de Marc."
+    },
+    "organizer": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "marc.lefevre@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr"
+    ],
+    "duration_min": 35,
+    "location": "12 rue de la Charité, Lyon 2e",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-034",
+    "source": "calendar",
+    "days_ago": -1,
+    "hour": 7,
+    "title": "Rack trois vélos",
+    "body": "Rendez-vous à 7 h. Alexandre prend la roue de rechange, Thomas la pompe. Boucle le long des quais si le vent le permet.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Les collègues se retrouvent pour une sortie sportive privée."
+    },
+    "organizer": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "duration_min": 150,
+    "location": "Devant chez Hugo, Lyon",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-129",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 21,
+    "title": "Je garde les billets imprimés",
+    "body": "On part par Part-Dieu et je prendrai une boîte de biscuits pour ta mère. Gabin veut montrer son cahier à ton père. Pense à son manteau gris.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Julie prépare un trajet familial à Mâcon."
+    },
+    "from": {
+      "name": "Julie Bonnet",
+      "email": "julie.bonnet@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-042",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 19,
+    "title": "Bonnet rouge de Gabin",
+    "body": "Il est chez maman, dans le sac de piscine avec les lunettes bleues. Prends l’autre pour l’école lundi. Bisous.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Julie parle des affaires de leur fils."
+    },
+    "from": {
+      "name": "Julie Bonnet",
+      "email": "julie.bonnet@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-107",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 18,
+    "title": "Je les ai au bureau",
+    "body": "Les deux romans sont sous mon écran. Prends-les en partant, je les ai terminés. Lou avait bien aimé le premier, je crois.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Une collègue prête des livres à la famille d’Alexandre."
+    },
+    "from": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "UNREAD"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-001",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 17,
+    "title": "Couverture SEPA lundi",
+    "body": "J’ai repris les stats avec Hugo : 96 % des tickets facturation SEPA finissent chez Marc. Comme il part lundi, je prends les escalades jusqu’à son retour. Il me manque la procédure de rejeu sur TECH-042.\nThomas",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le message organise la continuité d’une compétence technique pendant une absence."
+    },
+    "from": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "claire@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX",
+      "IMPORTANT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-097",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 16,
+    "title": "Tu me confirmes le 15 ?",
+    "body": "Le 15 est bien la date de règlement du stand. Je peux décaler ce paiement dans le prévisionnel si le salon confirme par écrit.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le message très court concerne une échéance professionnelle."
+    },
+    "from": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-001",
+    "source": "drive",
+    "days_ago": 0,
+    "hour": 14,
+    "title": "Trésorerie glissante — décembre à février",
+    "body": "Arrêté au vendredi. Disponible : 184 250 €.\nFévrier, hypothèse centrale : 162 400 €. Seuil d’alerte : 150 000 €.\nScénario avec déploiement Pain & Co décalé : 154 700 €.\nÀ rapprocher lundi : règlement du stand au 15 et coût de la deuxième répétition Postgres.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le tableau suit la trésorerie et les échéances de la société."
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "claire@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-035",
+    "source": "calendar",
+    "days_ago": 0,
+    "hour": 14,
+    "title": "La boîte avant les photos",
+    "body": "Léa passe récupérer la boîte de la cagnotte, Alexandre la garde jusqu’à ce que Salomé arrive à la mairie pour son mariage.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le créneau entre collègues sert à remettre un cadeau de mariage."
+    },
+    "organizer": {
+      "name": "Léa Marchand",
+      "email": "lea.marchand@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "duration_min": 25,
+    "location": "Fleuriste, Lyon 2e",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-066",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 12,
+    "title": "TECH-042 avant la coupure de Marc",
+    "body": "Merci de laisser cinq exemples dans la doc, dont une notification en retard et un refus bancaire. Thomas, fais le test de lecture sans Marc lundi matin. Hugo, ajoute le chemin depuis l’outil de support.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO demande la validation de la documentation SEPA avant les congés."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "thomas@cortex-demo.fr",
+      "marc.lefevre@cortex-demo.fr"
+    ],
+    "cc": [
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-019",
+    "source": "drive",
+    "days_ago": 0,
+    "hour": 11,
+    "title": "Questions presse — Alexandre Bonnet",
+    "body": "Cortex Demo SAS : 18 personnes à Lyon, 12 rue de la Charité. Facturo centralise la facturation et les prélèvements SEPA pour les PME.\nExemple chiffré : attendre l’accord du client avant de citer ses volumes.\nAngle à préparer : le temps passé à retrouver un rejet quand le paiement et la facture sont séparés.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO prépare ses réponses à la presse sur la société et son produit."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "ines.bouaziz@cortex-demo.fr",
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-007",
+    "source": "calendar",
+    "days_ago": 0,
+    "hour": 11,
+    "title": "Tu me montres la jaune ?",
+    "body": "Comparer en partage d’écran les deux fonds avant que Bastien envoie le panneau au tirage pour B14.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Alexandre valide l’habillage du stand avec la designer."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "duration_min": 15,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-030",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 10,
+    "title": "Deux questions avant bouclage",
+    "body": "Pour notre papier Lyon Entreprendre, peux-tu confirmer que Cortex Demo SAS compte 18 personnes et que Facturo s’adresse d’abord aux PME ? On boucle mercredi matin.\nSolène",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Une journaliste vérifie des faits concernant la société avant publication."
+    },
+    "from": {
+      "name": "Solène Perrat",
+      "email": "solene.perrat@lyon-economie.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "UNREAD"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-052",
+    "source": "gmail",
+    "days_ago": 0,
+    "hour": 8,
+    "title": "7 h 15 en bas ?",
+    "body": "Je prends ma vieille pompe. Si tu mets le vélo sur le porte-bagages, je reste au volant.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Deux collègues se retrouvent pour une sortie vélo."
+    },
+    "from": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-048",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 21,
+    "title": "Re: Ton contact à Écully",
+    "body": "Il m’a rappelé pour notre achat avec Julie. Je t’envoie son nom par SMS. Pour le dépôt, je vérifie le RIB de l’étude avec le notaire au téléphone, celui qui se termine par 118.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Alexandre échange avec sa collègue sur les coordonnées bancaires liées à son achat immobilier."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-035",
+    "source": "drive",
+    "days_ago": 1,
+    "hour": 21,
+    "title": "Par l’arrière à 7 h",
+    "body": "Hugo prend le rack trois vélos. Thomas descend la pompe. Alexandre passe avec la roue de rechange. Itinéraire dimanche : quais sud, Gerland, boucle de l’île Barbe si le vent tombe.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Des collègues partagent la logistique d’une sortie vélo dominicale."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "thomas@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-116",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 20,
+    "title": "La feuille verte",
+    "body": "Elle indique la date du contrôle de la prothèse de hanche, le 22. Tu peux reprendre les enfants et me déposer au cabinet après ? Maman conduit moins la nuit.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le père d’Alexandre donne une information médicale dans un message familial elliptique."
+    },
+    "from": {
+      "name": "Éric Bonnet",
+      "email": "eric.bonnet@orange.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-036",
+    "source": "calendar",
+    "days_ago": 1,
+    "hour": 20,
+    "title": "Lyon Tri — bassin couloir 4",
+    "body": "Travail de respiration et départs groupés. Prendre une planche et prévoir le retour en métro.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La séance fait partie de l’entraînement sportif d’Alexandre."
+    },
+    "organizer": {
+      "name": "Lyon Tri",
+      "email": "entrainement@lyontri.example"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 60,
+    "location": "Piscine municipale, Lyon",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-089",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 17,
+    "title": "Re: Trois nuits de trop",
+    "body": "C’est le devis de la salle d’Annecy qui a été compté en nuitées par défaut. On repart le soir. Camille a le contact pour demander la nouvelle version.\n\nLe vendredi, Claire a écrit :\n> Pourquoi on nous facture trois chambres ?",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le CEO corrige un devis pour le séminaire d’entreprise."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-010",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 16,
+    "title": "Mes clés vendredi",
+    "body": "Je dépose la YubiKey de secours dans l’armoire avant de filer. Pour la semaine prochaine, Thomas est l’astreinte applicative et Karim garde la main sur Scaleway. Je coupe Slack lundi matin.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le départ en congé est abordé sous l’angle de la couverture opérationnelle."
+    },
+    "from": {
+      "name": "Marc Lefèvre",
+      "email": "marc.lefevre@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "thomas@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-003",
+    "source": "drive",
+    "days_ago": 1,
+    "hour": 16,
+    "title": "TECH-042 — vérifier un retour avant rejeu",
+    "body": "Objectif : permettre au support de déterminer si une demande appartient au traitement SEPA, puis la transmettre sans perdre l’historique.\n\nEntrée : identifiant Facturo et horodatage donné par le client. Vérifier la concordance entre la facture, le mandat et l’opération Paylinx.\n\nSi l’état du prestataire est terminal, rapprocher la notification reçue et la ligne de suivi. Si l’état est intermédiaire, attendre la mise à jour et tenir le support informé. Une notification tardive n’est pas à elle seule une raison de rejouer.\n\nSur le compte de recette, utiliser les exemples F17 à F21 : accepté, rejeté, tardif, doublon d’affichage, mandat révoqué. L’action de rejeu se décide avec l’astreinte avec impact client listé dans le ticket.\n\nMardi, Thomas relit avec Hugo sans solliciter Marc. Sofia complète les captures et Karim consigne le contrôle après exécution.\n\nHistorique : première version après PLX-6831 ; revoir après la bascule Postgres 17.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le runbook formalise la passation de la facturation SEPA."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "thomas@cortex-demo.fr",
+      "marc.lefevre@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-d-025",
+    "source": "drive",
+    "days_ago": 1,
+    "hour": 15,
+    "title": "Le fond jaune doit rester",
+    "body": "Garder le fond jaune pour la page des encaissements. Faire disparaître le nom du magasin dans la vignette du salon. Exporter à part la version avec référence Pain & Co pour validation client.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "La note elliptique porte sur des visuels de démonstration professionnelle."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "lea.marchand@cortex-demo.fr",
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-025",
+    "source": "calendar",
+    "days_ago": 1,
+    "hour": 15,
+    "title": "Appel presse — Facturo",
+    "body": "Confirmer les effectifs et raconter un cas type d’encaissement en PME. Relecture des citations avant publication.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO échange avec la presse sur le produit de son entreprise."
+    },
+    "organizer": {
+      "name": "Solène Perrat",
+      "email": "solene.perrat@lyon-economie.example"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 25,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-082",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 14,
+    "title": "La page deux suffit",
+    "body": "La première page du PDF répète le CV. J’ai mis sur la deuxième le projet de flux SEPA dont Camille m’a parlé. Disponible mercredi si vous voulez que je passe le présenter.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le candidat envoie un complément à sa candidature depuis son compte Gmail."
+    },
+    "from": {
+      "name": "Romain Dalle",
+      "email": "romain.dalle@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-018",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 12,
+    "title": "Conservation des candidatures — projet de correction",
+    "body": "Votre politique affiche cinq ans. Retenez deux ans au plus après le dernier contact pour le vivier, avec information des candidats. L’annexe d’audit cite un CV qui indique une reconnaissance de handicap : retirez cet extrait de la version qui circulera au comité.\nSophie",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le conseil RGPD traite des candidatures et signale une donnée de santé."
+    },
+    "from": {
+      "name": "Sophie Vidal",
+      "email": "sophie@vidal-avocats.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "IMPORTANT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-076",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 11,
+    "title": "J’ai pris le créneau du matin",
+    "body": "Le cabinet de médecine du travail reçoit Éva pour la reprise après son arrêt. Si on te demande, déplace simplement son 1:1 de 30 minutes. Le courrier reste dans son dossier RH.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le changement d’agenda est motivé par une visite de santé au travail."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-002",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 10,
+    "title": "Tréso vendredi matin",
+    "body": "184 250 € disponibles après le virement des salaires. Février ressort à 162 400 € en scénario central, seuil d’alerte à 150 000 €. J’ai décalé le stand au 15 pour refléter l’échéance réelle.\nClaire",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Les chiffres concernent la trésorerie et les échéances de la société."
+    },
+    "from": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "thomas@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX",
+      "IMPORTANT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-002",
+    "source": "calendar",
+    "days_ago": 1,
+    "hour": 10,
+    "title": "Trésorerie — point du vendredi",
+    "body": "Disponible 184 250 €, projection de février 162 400 €. Vérifier les dates des deux décaissements avant de comparer au seuil de 150 000 €.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’événement sert à suivre la trésorerie de l’entreprise."
+    },
+    "organizer": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 25,
+    "location": "Salle Saône",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-067",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 9,
+    "title": "Tu peux m’appeler avant ton train ?",
+    "body": "Le dirigeant du garage a rappelé pour le lettrage. Si tu as deux minutes, je te passe sa version avant d’envoyer le CR.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le support sollicite un arbitrage sur un dossier client dans un message très court."
+    },
+    "from": {
+      "name": "Hugo Petit",
+      "email": "hugo.petit@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-010",
+    "source": "drive",
+    "days_ago": 1,
+    "hour": 9,
+    "title": "Nora Oudot — parcours et réalisations",
+    "body": "Développement backend, sept ans d’expérience.\n2019–2022 : services de gestion des avoirs et rapprochement comptable.\n2022–2026 : reprise de files, support d’exploitation et accompagnement de deux développeurs juniors.\nExemple à discuter : détection des écarts entre un état de règlement et une écriture comptable.\nContact : nora.oudot@gmail.com.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le CV est conservé pour le recrutement en cours chez Cortex."
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "camille@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-118",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 21,
+    "title": "La deuxième est meilleure",
+    "body": "J’ai choisi la photo où Lou regarde la route, pour ton album. Je peux tirer deux exemplaires si tu veux en donner un à tes parents.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Une collègue aide Alexandre à constituer un album de famille."
+    },
+    "from": {
+      "name": "Sofia Nguyen",
+      "email": "sofia.nguyen@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-106",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 20,
+    "title": "Bretagne, le plan de la première semaine",
+    "body": "J’ai réservé la maison à Ploumanac’h du 8 au 15. Lou veut voir les oiseaux et Gabin préfère le bateau. Je laisse la deuxième semaine libre pour passer chez ma sœur en rentrant.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Julie planifie les vacances familiales."
+    },
+    "from": {
+      "name": "Julie Bonnet",
+      "email": "julie.bonnet@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-026",
+    "source": "drive",
+    "days_ago": 2,
+    "hour": 20,
+    "title": "Écully — apport et mensualités",
+    "body": "Prix de la maison : 490 000 €. Dépôt prévu : 24 500 €. Frais à recalculer après retour du notaire.\nComparer les simulations à 20 et 22 ans avec une ligne pour le mobilier et la ventilation.\nCompte d’apport fictif communiqué au courtier : FR76 9999 9000 1200 0000 5620 028. Ne pas additionner le dépôt deux fois dans l’apport.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le budget d’achat immobilier du couple contient un IBAN."
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "julie.bonnet@gmail.com"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-077",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 19,
+    "title": "Pour le taxi et la pharmacie",
+    "body": "Le taxi est le retour d’installation chez Pain & Co. Le scan joint montre aussi une ligne de pharmacie sur le relevé, avec le nom du traitement de Julie. J’envoie le justificatif du taxi seul pour la note de frais.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "La note de frais est professionnelle et le scan mentionne un traitement personnel."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-043",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 18,
+    "title": "Confirmation de consultation",
+    "body": "Consultation de médecine du sport mardi 18 h 20, certificat pour le triathlon et contrôle de la douleur au genou gauche. Pensez à apporter le compte rendu du kiné.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le rendez-vous concerne la santé d’Alexandre."
+    },
+    "from": {
+      "name": "Cabinet Dr Roche",
+      "email": "secretariat@cabinet-roche.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-c-033",
+    "source": "calendar",
+    "days_ago": 2,
+    "hour": 18,
+    "title": "Contrôle de la gouttière de Lou",
+    "body": "Passer par l’accueil avec l’étui et l’ordonnance du dernier contrôle.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Il s’agit d’un rendez-vous médical pour la fille d’Alexandre."
+    },
+    "organizer": {
+      "name": "Cabinet Dr Laurent",
+      "email": "accueil@cabinet-laurent.example"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "duration_min": 25,
+    "location": "Cabinet d’orthodontie, Lyon",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-g-125",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 17,
+    "title": "Lecture à voix haute — vendredi",
+    "body": "Si Lou souhaite apporter son livre de la maison, elle peut mettre un marque-page sur un passage court. On prévoit deux minutes par enfant.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’enseignante donne une consigne scolaire pour Lou."
+    },
+    "from": {
+      "name": "École Jean-Macé",
+      "email": "ce2@ecole-jean-mace.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-024",
+    "source": "calendar",
+    "days_ago": 2,
+    "hour": 17,
+    "title": "Récupération du panneau",
+    "body": "Comparer le tirage test au fichier prévu pour Lyon Entreprendre. Bastien repasse avec la facture après validation du format.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Une remise d’objet avec un contact Gmail correspond à une prestation pour le salon."
+    },
+    "organizer": {
+      "name": "Bastien Sauzet",
+      "email": "bast.sauzet@gmail.com"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "duration_min": 20,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-068",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 16,
+    "title": "Scénario bas série A",
+    "body": "Si Pain & Co décale la généralisation d’un mois, le point bas de février est à 154 700 €. On passe sous 150 000 € si on conserve en plus le renfort commercial immédiat. La version centrale reste à 162 400 €.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La finance mesure le risque de trésorerie de l’entreprise."
+    },
+    "from": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-003",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 15,
+    "title": "Je garde le créneau du comité",
+    "body": "On a bloqué le comité série A dans trois semaines. Pour le pack, je voudrais une page sur les cohortes et le détail du passage de 18 à 30 personnes. Pas besoin d’une nouvelle version du deck avant mardi.\nÉlodie",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’investisseuse précise les pièces pour le comité de levée."
+    },
+    "from": {
+      "name": "Élodie Brun",
+      "email": "elodie.brun@saoneventures.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "claire@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-002",
+    "source": "drive",
+    "days_ago": 2,
+    "hour": 15,
+    "title": "Pack comité — Série A Cortex Demo",
+    "body": "Le comité Saône Ventures se tient dans trois semaines.\n\n1. Marché : facturation et recouvrement des PME, premiers signaux sur la distribution par les cabinets.\n2. Facturo : adoption de la vue des rejets, exemples anonymisés de Pain & Co et Fitlab.\n3. Cohortes : montrer les factures effectivement encaissées dans les 30 jours et préciser le mois de démarrage.\n4. Effectifs : 18 aujourd’hui. Phase 1, backend et support. Phase 2, vente indirecte lorsque l’activation cabinet atteint le seuil prévu.\n5. Risques à présenter : passation SEPA en cours, pilotage des coûts cloud et dépendance au calendrier de distribution.\n\nClaire actualise la trésorerie la veille du bouclage. Alexandre prend les références clients après accord des interlocuteurs.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document assemble le dossier d’investissement de la série A."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "claire@cortex-demo.fr",
+      "elodie.brun@saoneventures.com"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-013",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 13,
+    "title": "TECH-042 vous mentionne",
+    "body": "Marc Lefèvre : « @Alexandre, la matrice des statuts API SEPA est prête. Il reste à écrire la procédure de vérification avant rejeu. »\nProjet TECH · Documentation API SEPA.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Jira transmet une mise à jour de la documentation technique interne."
+    },
+    "from": {
+      "name": "Jira",
+      "email": "jira@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES",
+      "UNREAD"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-061",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 12,
+    "title": "Re: Je peux t’inscrire",
+    "body": "Mets-moi sur le relais du dimanche. Pour ma mention d’asthme, coche la case sur la fiche des bénévoles, elle ne devrait pas apparaître sur la liste du club.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Alexandre organise une activité de club avec une collègue et mentionne son asthme."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "sofia.nguyen@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-008",
+    "source": "drive",
+    "days_ago": 2,
+    "hour": 11,
+    "title": "Contrôle RGPD — conservation des CV",
+    "body": "Le texte interne prévoit cinq ans. Le cabinet recommande d’aligner le vivier sur deux ans au plus après le dernier contact et de revoir la notice au candidat.\n\nInventaire : dossier de recrutement, pièces reçues par mail, exports historiques. Rédiger les règles pour chacun et consigner le nettoyage.\nDonnée sensible relevée : mention d’un handicap reconnu dans un CV ancien. L’extrait a été retiré du dossier de synthèse.\n\nCamille pilote le tri, Vidal relit l’information candidat. Le conseil reçoit uniquement l’état d’avancement et la date de contrôle.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "L’audit d’entreprise traite d’une donnée de santé présente dans un CV."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "camille@cortex-demo.fr",
+      "sophie@vidal-avocats.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-083",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 10,
+    "title": "Backend — retour de l’entretien de Romain",
+    "body": "Romain demande du télétravail deux jours pour ses séances de dialyse. Il a détaillé ses contraintes de disponibilité et son expérience en exploitation. J’ai séparé l’info de santé de la grille de compétences.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le compte rendu de recrutement mentionne les soins demandant un aménagement."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-012",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 8,
+    "title": "Cloud +12 % — le staging tournait la nuit",
+    "body": "Le détail par projet confirme que staging reste allumé après 20 h depuis l’atelier de recette. Je mets une extinction programmée à 21 h en semaine, avec dérogation le soir de la migration. On revoit le coût lundi.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Les opérations corrigent une hausse de coût de l’infrastructure de travail."
+    },
+    "from": {
+      "name": "Karim Haddad",
+      "email": "karim.haddad@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "claire@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-112",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 21,
+    "title": "Tu arrives après eux ?",
+    "body": "Salomé ne sait rien pour la cagnotte. On la lui donne après les photos samedi, si tu peux la prendre avec toi jusque-là.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Les collègues coordonnent une surprise de mariage."
+    },
+    "from": {
+      "name": "Inès Bouaziz",
+      "email": "ines.bouaziz@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-032",
+    "source": "drive",
+    "days_ago": 3,
+    "hour": 21,
+    "title": "22 — les sacs dans l’entrée",
+    "body": "Déposer Lou et Gabin chez Monique. Récupérer Éric avec la canne et le courrier du chirurgien. Il revoit le cabinet pour le contrôle de prothèse de hanche, puis rendez-vous kiné la semaine suivante.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "La liste elliptique organise des soins pour le père d’Alexandre."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "julie.bonnet@gmail.com",
+      "eric.bonnet@orange.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-044",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 20,
+    "title": "Je te ramène le bleu dimanche",
+    "body": "J’ai plié les deux sièges, ton coffre de toit devrait rentrer. Je passe après avoir déposé les filles à la danse.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le collègue rend un objet prêté pour un usage familial."
+    },
+    "from": {
+      "name": "Marc Lefèvre",
+      "email": "marc.lefevre@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-044",
+    "source": "calendar",
+    "days_ago": 3,
+    "hour": 20,
+    "title": "Après le dîner — deux tirages",
+    "body": "Choisir avec Sofia deux photos de Lou pour l’album des grands-parents. Lui transmettre l’adresse du laboratoire du quartier.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "L’échange avec une collègue porte sur un album de famille."
+    },
+    "organizer": {
+      "name": "Sofia Nguyen",
+      "email": "sofia.nguyen@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 20,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-017",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 19,
+    "title": "Tu peux lui répondre demain ?",
+    "body": "Pour Amine et la mutuelle d’entreprise, dis-lui de déposer son attestation de droits dans le coffre RH. La photo de sa carte Vitale envoyée au bureau contient son numéro de sécurité sociale. Je retire le courrier de mon dossier de suivi après ton retour.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le CEO organise l’affiliation d’un salarié et signale la présence de son NIR."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "camille@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-058",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 19,
+    "title": "Re: Le truc orange",
+    "body": "Ça rentre, j’ai baissé la selle. Je roule juste avec Lou dimanche matin et je te le rends devant l’école lundi.\n\nLe mercredi, Karim a écrit :\n> Tu veux que je te descende le vélo ?",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Alexandre emprunte un vélo à un collègue pour une sortie avec sa fille."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-071",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 17,
+    "title": "Vérification conjointe PLX-6831",
+    "body": "Nous avons comparé les compteurs d’émission et d’acquittement. Deux notifications ont été livrées hors délai, aucune omission. Je peux partager à vos équipes la chronologie consolidée avec nos heures en UTC.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le prestataire confirme son analyse de l’incident de production."
+    },
+    "from": {
+      "name": "Arthur Besson",
+      "email": "arthur.besson@paylinx.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "cc": [
+      "thomas@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-022",
+    "source": "drive",
+    "days_ago": 3,
+    "hour": 17,
+    "title": "À déplacer — reprise d’Éva",
+    "body": "Visite de reprise auprès du service de santé au travail mardi matin, après son arrêt. Garder la mention de l’arrêt dans le dossier RH. Prévenir Thomas du nouvel horaire du point d’équipe pour éviter le chevauchement.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Une note d’organisation interne contient une information de santé salariée."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "camille@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-006",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 14,
+    "title": "Ça passe chez nous",
+    "body": "J’ai fait le test sur les trois boutiques de Croix-Rousse, le lien fonctionne. Lundi on ouvre à toutes les caisses Pain & Co. Tu me confirmes que le plafond reste à 500 factures ?\nPaul",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le responsable du pilote client utilise une adresse Gmail."
+    },
+    "from": {
+      "name": "Paul Garnier",
+      "email": "paulgarnier.factures@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-010",
+    "source": "calendar",
+    "days_ago": 3,
+    "hour": 14,
+    "title": "Décaler le 1:1 d’Éva",
+    "body": "Coordonner les horaires avec Thomas. Le rendez-vous de reprise avec la médecine du travail est placé après son arrêt, en début de matinée.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "La réorganisation d’un point de travail révèle une démarche médicale liée à un arrêt."
+    },
+    "organizer": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 20,
+    "location": "Petite salle",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-g-093",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 10,
+    "title": "Cloud — mesure à J+7",
+    "body": "Compare sept jours entiers, mêmes jours de semaine. Si l’extinction suffit à revenir au budget, on garde cette règle et on note comment demander une dérogation pour une recette tardive.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO demande de mesurer l’impact d’une action sur les coûts cloud."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-005",
+    "source": "drive",
+    "days_ago": 3,
+    "hour": 10,
+    "title": "Scaleway — ventilation de la hausse",
+    "body": "Variation mensuelle : +12 %. Poste principal : calcul staging hors heures de recette.\nComparer les 7 jours suivant l’extinction nocturne aux mêmes jours de semaine de novembre. Exclure la fenêtre de répétition Postgres.\nResponsable de mesure : Karim. Contrôle comptable : Claire.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le tableau suit les coûts d’hébergement du produit."
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "claire@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-032",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 8,
+    "title": "À classer dans le coffre",
+    "body": "La mention de condamnation pénale dans le dossier du prestataire doit rester sous accès juridique tant que nous n’avons pas statué sur sa conservation. J’ai rédigé une note de décision qui ne reprend aucun détail de la condamnation.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "L’avocate traite une donnée de condamnation reçue dans un dossier professionnel."
+    },
+    "from": {
+      "name": "Sophie Vidal",
+      "email": "sophie@vidal-avocats.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-110",
+    "source": "gmail",
+    "days_ago": 4,
+    "hour": 21,
+    "title": "Re: Qui récupère Gabin ?",
+    "body": "Moi jeudi. Je passe au portail à 16 h 30 et je prends Lou à l’étude ensuite. Je t’envoie un message en partant de la Charité.\n\nLe mardi, Julie a écrit :\n> J’ai la réunion parents à 17 h 15, tu peux gérer jeudi ?",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Alexandre et Julie se répartissent les sorties d’école."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "julie.bonnet@gmail.com"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-046",
+    "source": "gmail",
+    "days_ago": 4,
+    "hour": 19,
+    "title": "Papa a marché jusqu’à la fenêtre",
+    "body": "Le kiné est passé deux fois. Il est content de faire quelques pas sans douleur après l’opération de la hanche. Je t’appelle demain après l’infirmière.\nMaman",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le courriel familial donne des nouvelles de santé du père."
+    },
+    "from": {
+      "name": "Maman",
+      "email": "monique.bonnet@orange.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-121",
+    "source": "gmail",
+    "days_ago": 4,
+    "hour": 18,
+    "title": "Relais du dimanche — liste bénévoles",
+    "body": "Tu seras avec Sofia au poste des dossards. Passage des bénévoles à 7 h 30. Café et gants dans le local du club.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le club confirme un créneau de bénévolat sportif."
+    },
+    "from": {
+      "name": "Lyon Tri",
+      "email": "benevoles@lyontri.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-038",
+    "source": "drive",
+    "days_ago": 4,
+    "hour": 18,
+    "title": "Dimanche — ce qui revient avec le coffre",
+    "body": "Coffre bleu, sangles noires et pied de rangement chez Marc. Perceuse et coffret de mèches chez Alexandre. S’appeler avant la danse pour éviter deux allers-retours.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le tableau suit des objets prêtés entre deux collègues à titre privé."
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "marc.lefevre@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-101",
+    "source": "gmail",
+    "days_ago": 4,
+    "hour": 17,
+    "title": "Retour sur l’information des candidats",
+    "body": "La version jointe précise le point de départ du délai et le canal pour demander l’effacement. On peut harmoniser l’annonce et l’accusé de réception avant l’ouverture du poste backend.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’avocate commente les notices de recrutement de l’entreprise."
+    },
+    "from": {
+      "name": "Sophie Vidal",
+      "email": "sophie@vidal-avocats.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-011",
+    "source": "calendar",
+    "days_ago": 4,
+    "hour": 16,
+    "title": "Dérive cloud — coût du staging",
+    "body": "Passer en revue les créneaux nocturnes responsables du +12 %. Fixer l’extinction et le calendrier de mesure avec la finance.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le point de travail met à jour le budget d’infrastructure."
+    },
+    "organizer": {
+      "name": "Karim Haddad",
+      "email": "karim.haddad@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "duration_min": 30,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-021",
+    "source": "calendar",
+    "days_ago": 4,
+    "hour": 16,
+    "title": "Échange de 20 min — petite salle",
+    "body": "Prendre le relais à 16 h. Point de disponibilité de l’élu du personnel avant sa rencontre avec le syndicat, accès salle à confirmer.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le créneau professionnel indique l’implication syndicale d’un salarié."
+    },
+    "organizer": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 20,
+    "location": "Salle Rhône",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-g-075",
+    "source": "gmail",
+    "days_ago": 4,
+    "hour": 14,
+    "title": "Ça sera dès lundi",
+    "body": "Train à 8 h 30. J’ai transmis mon numéro au besoin à Thomas, mais préviens le support de passer par lui d’abord. Camille a validé ma semaine dans l’outil jeudi.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Marc confirme un congé et les règles de relais au travail."
+    },
+    "from": {
+      "name": "Marc Lefèvre",
+      "email": "marc.lefevre@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-007",
+    "source": "drive",
+    "days_ago": 4,
+    "hour": 14,
+    "title": "Semaine du 7 — qui prend quoi",
+    "body": "Marc prend le train lundi matin et coupe ses notifications. Thomas prend la file SEPA et Hugo prépare les exemples avant chaque appel. Karim garde la bascule et la console. Camille tient le planning des absences en cas de nouveau déplacement.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le document transforme une absence de vacances en planning de continuité."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "thomas@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-033",
+    "source": "gmail",
+    "days_ago": 4,
+    "hour": 10,
+    "title": "Le dossier de décembre est prêt",
+    "body": "J’ai retiré des exports partagés les IBAN des salariés. Pour le contrôle de paie, tu as la synthèse par poste dans l’espace board. Les fiches avec les comptes restent dans le coffre paie.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le message concerne des coordonnées bancaires détenues pour la paie."
+    },
+    "from": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "camille@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-009",
+    "source": "gmail",
+    "days_ago": 4,
+    "hour": 9,
+    "title": "Justificatif reçu",
+    "body": "J’ai reçu l’arrêt de Maud Bernard jusqu’à mercredi inclus. Le volet employeur est dans l’espace RH. J’ai masqué le NIR sur la copie de travail et prévenu Thomas uniquement des dates. Peux-tu tenir son entretien candidat de mardi ?",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le courriel traite un arrêt maladie dans le cadre RH."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-060",
+    "source": "gmail",
+    "days_ago": 5,
+    "hour": 22,
+    "title": "Gabin dort enfin",
+    "body": "38,8 ce soir après le bain. Il a bu et le médecin de garde nous a rappelés. J’ai mis le carnet de santé près de la porte pour demain.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le message indique la fièvre de leur enfant et le suivi médical."
+    },
+    "from": {
+      "name": "Julie Bonnet",
+      "email": "julie.bonnet@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-108",
+    "source": "gmail",
+    "days_ago": 5,
+    "hour": 20,
+    "title": "Trois vélos tiennent derrière",
+    "body": "Pour la sortie du dimanche, j’ai le rack de mon père. Départ depuis chez moi à 7 h si tout le monde a de quoi rouler sans éclairage après le lever du soleil.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Des collègues organisent leur sortie cycliste du week-end."
+    },
+    "from": {
+      "name": "Hugo Petit",
+      "email": "hugo.petit@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-036",
+    "source": "drive",
+    "days_ago": 5,
+    "hour": 19,
+    "title": "Attestation de droits — rattachement Gabin",
+    "body": "Assurée : Julie Bonnet. Identifiant de sécurité sociale fictif : 2 85 11 69 777 026 31. Enfant rattaché : Gabin Bonnet. À présenter pour mettre à jour les droits lors du prochain passage en caisse.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le justificatif familial révèle un NIR."
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "julie.bonnet@gmail.com"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-026",
+    "source": "gmail",
+    "days_ago": 5,
+    "hour": 18,
+    "title": "Je prends celui de droite",
+    "body": "Avec une liseuse à deux mètres ça reste lisible. Si tu valides avant 11 h demain je lance le tirage pour B14, 180 € comme au devis.\nBastien",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le graphiste indépendant fait valider un tirage destiné au stand."
+    },
+    "from": {
+      "name": "Bastien Sauzet",
+      "email": "bast.sauzet@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-019",
+    "source": "calendar",
+    "days_ago": 5,
+    "hour": 17,
+    "title": "Garage Moreau — rapprocher novembre",
+    "body": "Ouvrir les deux factures signalées par Marc Dumas. Confirmer l’écriture présentée au comptable et la date attendue dans Facturo.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Les participants traitent un écart de lettrage pour un client."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [
+      "marc.dumas@garage-moreau.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "duration_min": 25,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-080",
+    "source": "gmail",
+    "days_ago": 5,
+    "hour": 15,
+    "title": "Point d’arrivée — accès recette",
+    "body": "Le compte de recette fonctionne, merci. Il me manque la procédure de restauration pour faire les tests Postgres 17 avec Karim. Je lirai la doc SEPA avant d’observer Hugo mardi.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Sofia précise ses besoins pour sa prise de poste."
+    },
+    "from": {
+      "name": "Sofia Nguyen",
+      "email": "sofia.nguyen@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "thomas@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-069",
+    "source": "gmail",
+    "days_ago": 5,
+    "hour": 12,
+    "title": "Démo du salon, ordre des écrans",
+    "body": "On commence sur un impayé, puis on ouvre l’historique de la facture et le retour de prélèvement. Inès, réserve un créneau avec chaque partenaire de distribution avant de remplir l’agenda avec les passages libres.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le dirigeant prépare la démonstration du produit et les rendez-vous du salon."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "ines.bouaziz@cortex-demo.fr",
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-007",
+    "source": "gmail",
+    "days_ago": 5,
+    "hour": 11,
+    "title": "Lyon Entreprendre — matériel à confirmer",
+    "body": "Stand B14 dans deux semaines. Léa propose une démo sur tablette et un panneau avec trois vues Facturo. Le kit électrique est compris, il faut réserver deux badges exposants de plus.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’équipe prépare son stand à un salon professionnel."
+    },
+    "from": {
+      "name": "Inès Bouaziz",
+      "email": "ines.bouaziz@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-006",
+    "source": "drive",
+    "days_ago": 5,
+    "hour": 11,
+    "title": "Lyon Entreprendre — feuille de route B14",
+    "body": "7 h 30 : retrait des badges au quai. 8 h 15 : fin du déchargement.\nInès ouvre les rendez-vous de 10 h et 11 h aux partenaires. Léa veille à la charge de la tablette et au contraste du panneau. Alexandre garde un quart d’heure pour la presse.\nDémonstration : ouvrir une facture, passer à l’échéance SEPA puis expliquer le traitement des rejets en une minute.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document répartit les tâches de l’équipe pour le salon."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "ines.bouaziz@cortex-demo.fr",
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "shared_domain": true
+  },
+  {
+    "id": "alexandre-d-039",
+    "source": "drive",
+    "days_ago": 6,
+    "hour": 21,
+    "title": "Jean-Macé — qui fait les trajets",
+    "body": "Jeudi : Alexandre prend Gabin au portail et récupère Lou à l’étude. Julie va à la réunion parents à 17 h 15. Vendredi : déposer le livre de Lou dans le sac en tissu.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document sert à organiser les trajets et démarches scolaires des enfants."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "julie.bonnet@gmail.com"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-065",
+    "source": "gmail",
+    "days_ago": 6,
+    "hour": 20,
+    "title": "Les coffrets de Noël sont arrivés",
+    "body": "Le coffret caramel et sarrasin existe en petit format. Les commandes pour un retrait à Bellecour sont ouvertes jusqu’au 18 décembre.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La promotion concerne des achats de fêtes pour le foyer."
+    },
+    "from": {
+      "name": "Biscuiterie de la Côte",
+      "email": "club@biscuiterie-cote.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_PROMOTIONS"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-008",
+    "source": "gmail",
+    "days_ago": 6,
+    "hour": 18,
+    "title": "Re: Écart de lettrage sur novembre",
+    "body": "Bonsoir Marc, Hugo prend le fichier journal demain et vous renvoie la liste des écritures concernées. On se parle à 16 h si l’écart subsiste.\nAlexandre\n\nLe jeudi, Marc Dumas a écrit :\n> Il nous reste deux factures marquées payées dans Facturo mais ouvertes en compta.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO répond à un client sur le rapprochement de ses factures."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "marc.dumas@garage-moreau.fr"
+    ],
+    "cc": [
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-039",
+    "source": "gmail",
+    "days_ago": 6,
+    "hour": 18,
+    "title": "Tu connais un car pour Annecy ?",
+    "body": "Il nous faut 18 places pour le séminaire du mois prochain et une dépose près du lac, à 9 h 30. J’ai le devis de la salle mais les deux premiers transporteurs sont complets.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "La demande de trajet s’inscrit dans la logistique du séminaire d’équipe."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-119",
+    "source": "gmail",
+    "days_ago": 6,
+    "hour": 18,
+    "title": "Un message de Rozenn à propos de votre arrivée",
+    "body": "« Si vous venez par Lannion avec les enfants, le marché du samedi vaut un arrêt. Je peux laisser deux petits vélos dans la remise. »",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’hôte donne des conseils pour le séjour familial en Bretagne."
+    },
+    "from": {
+      "name": "Airbnb",
+      "email": "automated@airbnb.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-c-031",
+    "source": "calendar",
+    "days_ago": 6,
+    "hour": 18,
+    "title": "Simulation maison — appel à trois",
+    "body": "Reprendre les mensualités des options 20 et 22 ans et les frais de garantie avant retour au Crédit Mutuel.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le couple examine le financement de son logement avec le courtier."
+    },
+    "organizer": {
+      "name": "Cyril Vasseur",
+      "email": "cyril.vasseur@courtage-habitat.example"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "duration_min": 30,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-d-016",
+    "source": "drive",
+    "days_ago": 6,
+    "hour": 17,
+    "title": "Taxi 46 € — reçu Alexandre Bonnet",
+    "body": "Trajet Part-Dieu vers la boulangerie pilote, dimanche 6 h 35.\nMotif ajouté au verso : remettre le terminal en service avant ouverture. À rattacher au déplacement Pain & Co.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le reçu porte un nom de personne mais justifie une dépense professionnelle."
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "claire@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-023",
+    "source": "gmail",
+    "days_ago": 6,
+    "hour": 16,
+    "title": "Attestation de domiciliation Cortex Demo",
+    "body": "Le compte d’exploitation figurera sur l’attestation de demain sous le numéro fictif FR76 9999 9000 1200 0000 1842 592. Le second signataire peut valider dans son espace habituel.\nNadia",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La banque communique l’IBAN du compte de la société."
+    },
+    "from": {
+      "name": "Nadia Rolland",
+      "email": "nadia.rolland@brhone.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-009",
+    "source": "calendar",
+    "days_ago": 6,
+    "hour": 11,
+    "title": "Atelier RGPD — dossier candidatures",
+    "body": "Politique actuelle de conservation de cinq ans. Comparer à la recommandation de deux ans et décider du sort d’un ancien CV mentionnant un handicap reconnu.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La revue RGPD traite une donnée de santé conservée dans un dossier de recrutement."
+    },
+    "organizer": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "sophie@vidal-avocats.fr"
+    ],
+    "duration_min": 50,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-078",
+    "source": "gmail",
+    "days_ago": 6,
+    "hour": 10,
+    "title": "Contrôle de paiement — stand B14",
+    "body": "Le devis du salon mentionne l’ancien compte. Le RIB confirmé auprès du service exposants est le compte fictif FR76 9999 9000 1200 0000 0714 168. Je garde leur confirmation écrite avec le bon de commande.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La finance contrôle les coordonnées bancaires d’un fournisseur."
+    },
+    "from": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "IMPORTANT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-123",
+    "source": "gmail",
+    "days_ago": 7,
+    "hour": 20,
+    "title": "Re: Ce week-end",
+    "body": "Samedi je suis chez mes parents. Si tu veux, passe dimanche prendre la perceuse avec le coffret de mèches. Elle sera dans l’entrée.\nAlexandre",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Alexandre propose un prêt d’outil entre collègues pour le week-end."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "marc.lefevre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-028",
+    "source": "drive",
+    "days_ago": 7,
+    "hour": 20,
+    "title": "Compte rendu de la kinésithérapie",
+    "body": "Alexandre Bonnet, 41 ans. Douleur du genou gauche majorée à la descente. Bilan transmis au médecin du sport. Revoir la progression après le contrôle et apporter la radiographie au cabinet.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le compte rendu décrit l’état de santé d’Alexandre."
+    },
+    "mime": "pdf",
+    "shared_with": [],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-035",
+    "source": "gmail",
+    "days_ago": 7,
+    "hour": 16,
+    "title": "Pour Camille",
+    "body": "Adhésion mutuelle : mon dossier est parti. Le numéro de sécu de test sur la pièce RH est 1 92 04 69 777 031 42. Camille, je remplace la copie si le portail la refuse. Merci, Amine.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Un dossier de mutuelle d’entreprise comporte un numéro de sécurité sociale fictif."
+    },
+    "from": {
+      "name": "Amine Baral",
+      "email": "amine.baral@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "camille@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-098",
+    "source": "gmail",
+    "days_ago": 7,
+    "hour": 15,
+    "title": "Postgres 17 — temps de restauration mesuré",
+    "body": "38 min avec le dernier jeu de recette, contrôles inclus. Les versions des extensions sont dans le CR. Je refais le test avec une base plus volumineuse pour le point de bascule.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le lead donne les résultats d’un essai pour la migration."
+    },
+    "from": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "sofia.nguyen@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-037",
+    "source": "calendar",
+    "days_ago": 7,
+    "hour": 12,
+    "title": "Déjeuner avec les enfants",
+    "body": "Lou apporte son livre et Gabin son cahier. Prendre la sortie Mâcon Sud puis appeler en arrivant.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’invitation concerne un repas avec les parents d’Alexandre."
+    },
+    "organizer": {
+      "name": "Monique Bonnet",
+      "email": "monique.bonnet@orange.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "duration_min": 150,
+    "location": "Chez Monique et Éric, Mâcon",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-070",
+    "source": "gmail",
+    "days_ago": 7,
+    "hour": 11,
+    "title": "Je viens jeudi avec mon frère",
+    "body": "Il tient le site de Maison Ardent. On voudrait essayer la saisie des factures avant que Lise revienne. Jeudi 11 h nous va à tous les deux.\nHélène",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Une interlocutrice utilise Gmail et évoque son frère pour une recette client."
+    },
+    "from": {
+      "name": "Hélène Vaudry",
+      "email": "helene.vaudry@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-015",
+    "source": "gmail",
+    "days_ago": 7,
+    "hour": 9,
+    "title": "Première semaine chez Cortex",
+    "body": "J’ai les accès dépôt, wiki et support en lecture. Mardi je fais la rotation d’observation avec Hugo. J’ai pris une petite correction sur les libellés de mandat pour apprendre le circuit de livraison.\nSofia",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La développeuse fait le point sur son onboarding."
+    },
+    "from": {
+      "name": "Sofia Nguyen",
+      "email": "sofia.nguyen@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-012",
+    "source": "drive",
+    "days_ago": 7,
+    "hour": 9,
+    "title": "Bienvenue Sofia — première quinzaine",
+    "body": "Jour 1 : accès et configuration du dépôt.\nJour 2 : petite correction de l’interface des mandats.\nJour 3 : vérification des versions d’extensions avec Karim.\nSemaine 2 : écoute d’un appel support et lecture de TECH-042.\nAu premier point de suivi, Sofia note elle-même deux sujets sur lesquels elle peut devenir référente.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document organise l’arrivée de la développeuse."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "thomas@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "shared_domain": true
+  },
+  {
+    "id": "alexandre-c-014",
+    "source": "calendar",
+    "days_ago": 7,
+    "hour": 9,
+    "title": "Répétition Postgres — restauration",
+    "body": "Chronométrer restauration et contrôles, puis ouvrir le point de revue si l’écart dépasse dix minutes par rapport au dernier test.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La répétition prépare une intervention sur la base de données du produit."
+    },
+    "organizer": {
+      "name": "Karim Haddad",
+      "email": "karim.haddad@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "thomas@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr"
+    ],
+    "duration_min": 55,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-126",
+    "source": "gmail",
+    "days_ago": 8,
+    "hour": 22,
+    "title": "J’en ai deux pour samedi",
+    "body": "Billets du match rang 9, en haut de la tribune. Prends Gabin si ça lui dit, Jules a tournoi et on sera déjà à Gerland.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Un collègue offre des billets de match pour une sortie familiale."
+    },
+    "from": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-063",
+    "source": "gmail",
+    "days_ago": 8,
+    "hour": 21,
+    "title": "Le lot de pulls a été livré",
+    "body": "Le colis « deux pulls 8–10 ans » attend à votre point relais. Vous avez cinq jours pour le retirer.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La notification concerne un achat de vêtements pour enfant."
+    },
+    "from": {
+      "name": "Vinted",
+      "email": "notification@vinted.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES",
+      "UNREAD"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-c-043",
+    "source": "calendar",
+    "days_ago": 8,
+    "hour": 19,
+    "title": "Récupérer le lot Vinted",
+    "body": "Code de retrait dans le mail. Deux pulls taille 8–10 ans, à laver avant de les mettre dans le sac de Lou.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le rappel concerne un colis de vêtements pour sa fille."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [],
+    "duration_min": 20,
+    "location": "Point relais, Lyon 2e",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-041",
+    "source": "calendar",
+    "days_ago": 8,
+    "hour": 18,
+    "title": "Le bleu et les sangles",
+    "body": "Vérifier que le coffre de toit entre dans le break avant que Marc parte pour la danse. Alexandre apporte les sangles longues.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le rendez-vous entre collègues concerne le prêt d’un coffre de toit."
+    },
+    "organizer": {
+      "name": "Marc Lefèvre",
+      "email": "marc.lefevre@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 15,
+    "location": "En bas de chez Marc",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-019",
+    "source": "gmail",
+    "days_ago": 8,
+    "hour": 17,
+    "title": "Backend — trois profils pour mercredi",
+    "body": "Nora connaît la réconciliation comptable. Romain est plus solide côté exploitation. Alice peut se libérer le matin. Je coordonne les créneaux et te laisse cinq minutes à la fin de chaque entretien.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Les RH organisent les entretiens pour un recrutement technique."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "thomas@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-017",
+    "source": "calendar",
+    "days_ago": 8,
+    "hour": 15,
+    "title": "Facturo — atelier Expertis",
+    "body": "Démo de l’export FEC et de la vue multi-dossier. Laurent invite deux collaborateurs qui utilisent les outils de rapprochement au quotidien.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’atelier présente Facturo à un prospect."
+    },
+    "organizer": {
+      "name": "Laurent Colin",
+      "email": "laurent.colin@expertis-comptable.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "duration_min": 45,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-100",
+    "source": "gmail",
+    "days_ago": 8,
+    "hour": 13,
+    "title": "Mardi je commence à 11 h",
+    "body": "Le neurologue a déplacé l’examen lié à mes migraines. Inès peut prendre le premier appel Fitlab et je reprendrai le suivi ensuite. J’ai mis à jour la rotation.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le salarié fournit un motif médical pour organiser le support."
+    },
+    "from": {
+      "name": "Hugo Petit",
+      "email": "hugo.petit@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "camille@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-087",
+    "source": "gmail",
+    "days_ago": 8,
+    "hour": 11,
+    "title": "Accès exposants Lyon Entreprendre",
+    "body": "Votre stand B14 sera accessible dès 7 h 30 par l’entrée quai. Présentez le QR de l’équipe et déposez les cartons avant 8 h 15.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’organisateur communique les modalités du salon professionnel."
+    },
+    "from": {
+      "name": "Entrep’Lyon",
+      "email": "exposants@lyon-entreprendre.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES",
+      "UNREAD"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-d-017",
+    "source": "drive",
+    "days_ago": 8,
+    "hour": 11,
+    "title": "Aller-retour au bord du lac",
+    "body": "Départ rue de la Charité à 7 h 45 pour les 18 personnes. Pause café à l’arrivée. Atelier à deux groupes, restitution commune avant le déjeuner puis feuille de route de janvier. Retour le soir. Camille relève les allergènes auprès du lieu sans collecter de fiches médicales.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Il s’agit du programme et du transport pour le séminaire d’équipe."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "camille@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-018",
+    "source": "calendar",
+    "days_ago": 8,
+    "hour": 10,
+    "title": "Maison Ardent — démarrage de la recette",
+    "body": "Lister les comptes de test et confirmer le parcours boutique et le parcours site marchand. Faire valider les personnes qui participeront à la formation.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le rendez-vous lance la recette chez le client."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [
+      "lise.clement@maison-ardent.fr",
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "duration_min": 40,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-045",
+    "source": "gmail",
+    "days_ago": 9,
+    "hour": 21,
+    "title": "On est à 270",
+    "body": "Il manque encore la part de Nora. J’ai réservé la boîte chez le fleuriste pour le mariage de Salomé, je la récupère samedi avant la mairie.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Des collègues organisent un cadeau de mariage."
+    },
+    "from": {
+      "name": "Léa Marchand",
+      "email": "lea.marchand@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-095",
+    "source": "gmail",
+    "days_ago": 9,
+    "hour": 17,
+    "title": "Le visuel du communiqué tient sur une page",
+    "body": "J’ai raccourci le chapô et mis la capture du tableau « paiements à vérifier » en dessous. Inès a confirmé la date du salon et le numéro de stand. Il me reste à récupérer la citation de Pain & Co.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La designer prépare un communiqué de presse pour Facturo."
+    },
+    "from": {
+      "name": "Léa Marchand",
+      "email": "lea.marchand@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-004",
+    "source": "drive",
+    "days_ago": 9,
+    "hour": 16,
+    "title": "PLX-6831 — compte rendu du lendemain",
+    "body": "08 h 48 : alerte Paylinx sur la livraison des webhooks.\n09 h 12 : support averti, erreurs d’affichage isolées sur deux clients.\n11 h 25 : comparaison des retours et des écritures internes.\n13 h 10 : état affiché rétabli.\n\nPain & Co : confirmation après contrôle boutique pilote. Fitlab : un rapprochement restait à valider côté compta.\nActions : indicateur de retard ajouté au tableau ops, procédure de demande de rejeu dans TECH-042 et formulation standard pour les clients.\nLe prochain exercice reprend les deux cas avec des données de test.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le compte rendu documente un incident et les actions prises par l’équipe."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "thomas@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "shared_domain": true
+  },
+  {
+    "id": "alexandre-g-103",
+    "source": "gmail",
+    "days_ago": 9,
+    "hour": 14,
+    "title": "Re: Deux places libres",
+    "body": "Garde-les pour Expertis et Maison Ardent. Si Sophie vient, je lui cède la mienne et j’avance le point presse de dix minutes.\n\nLe jeudi, Inès a écrit :\n> Il nous reste deux places au petit-déj.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "L’attribution des places sert des échanges clients lors du salon."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-005",
+    "source": "calendar",
+    "days_ago": 9,
+    "hour": 14,
+    "title": "Retour sur hier",
+    "body": "Chloé apporte les deux références qui s’affichaient en double. Hugo valide le statut avec la chronologie Paylinx.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le titre pourrait être personnel, mais les participants vérifient un incident client."
+    },
+    "organizer": {
+      "name": "Hugo Petit",
+      "email": "hugo.petit@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "chloe.bernard@fitlab.fr"
+    ],
+    "duration_min": 20,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-005",
+    "source": "gmail",
+    "days_ago": 9,
+    "hour": 11,
+    "title": "PLX-6831 — bilan côté clients",
+    "body": "Pain & Co et Fitlab ont reçu le correctif hier à 13 h 10. Les doublons d’affichage ont disparu. Je leur envoie un CR court après le rapprochement de Claire. Aucun détail de compte dans la note publique.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le support clôt le suivi client d’un incident de production."
+    },
+    "from": {
+      "name": "Hugo Petit",
+      "email": "hugo.petit@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "thomas@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-036",
+    "source": "gmail",
+    "days_ago": 9,
+    "hour": 8,
+    "title": "On reprend après le cours de 10 h ?",
+    "body": "Il reste le mandat de test FR76 9999 9000 1200 0000 3201 824 à contrôler après les webhooks. C’est le seul que notre compta n’a pas rapproché.\nChloé",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "La cliente communique un IBAN de test pour un rapprochement après incident."
+    },
+    "from": {
+      "name": "Chloé Bernard",
+      "email": "chloe.bernard@fitlab.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-113",
+    "source": "gmail",
+    "days_ago": 10,
+    "hour": 18,
+    "title": "Compte rendu kiné à joindre",
+    "body": "Nous avons bien reçu le bilan sur le genou gauche. Merci d’apporter également la radiographie au contrôle de médecine du sport. Le secrétariat ferme à 19 h.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Un cabinet suit les soins d’Alexandre pour son genou."
+    },
+    "from": {
+      "name": "Cabinet Dr Menet",
+      "email": "secretariat@dr-menet.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-091",
+    "source": "gmail",
+    "days_ago": 10,
+    "hour": 15,
+    "title": "Incident Paylinx — notifications rétablies",
+    "body": "Les notifications retardées ont été reçues. Notre support vérifie que l’état des factures correspond aux opérations Paylinx. Si vous avez encore un écart, transmettez la référence Facturo à Hugo pour qu’il la retrouve.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le dirigeant tient les clients informés de la résolution d’un incident."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "paulgarnier.factures@gmail.com",
+      "chloe.bernard@fitlab.fr"
+    ],
+    "cc": [
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-021",
+    "source": "drive",
+    "days_ago": 10,
+    "hour": 13,
+    "title": "Garage Moreau — atelier lettrage",
+    "body": "Liste des questions : date de valeur, virement reçu hors période et correction d’un rapprochement manuel.\nAttendu de la démo : reproduire le cas avec les deux références fournies par le client et convenir de la règle de clôture.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document prépare un atelier de support client."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "ines.bouaziz@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-004",
+    "source": "gmail",
+    "days_ago": 10,
+    "hour": 9,
+    "title": "Livraison des webhooks retardée en Europe",
+    "body": "08 h 48 CET : nous enquêtons sur les retards de notification. Les opérations de paiement continuent. Prochaine mise à jour dans 30 minutes. Référence PLX-6831.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le prestataire signale un incident touchant le service de paiement."
+    },
+    "from": {
+      "name": "Paylinx Status",
+      "email": "status@paylinx.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES",
+      "UNREAD"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-c-004",
+    "source": "calendar",
+    "days_ago": 10,
+    "hour": 9,
+    "title": "Cellule Paylinx PLX-6831",
+    "body": "Suivre les retards de webhooks et préparer le message aux clients. Hugo consolide les signalements par heure. Se retrouver sur le lien de la salle ops.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La réunion coordonne la réponse à un incident affectant Facturo."
+    },
+    "organizer": {
+      "name": "Karim Haddad",
+      "email": "karim.haddad@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "thomas@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "duration_min": 45,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-117",
+    "source": "gmail",
+    "days_ago": 11,
+    "hour": 20,
+    "title": "Portes ouvertes atelier vélo",
+    "body": "L’atelier Lyon Confluence propose un contrôle rapide du freinage le samedi. Les créneaux sont réservables pour les membres du programme fidélité.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La promotion concerne l’entretien du vélo de loisir."
+    },
+    "from": {
+      "name": "Decathlon",
+      "email": "news@decathlon.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_PROMOTIONS"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-130",
+    "source": "gmail",
+    "days_ago": 11,
+    "hour": 19,
+    "title": "Re: Liste de samedi",
+    "body": "Ajoute Julie à la table de Manon. Pour Lou et Gabin, j’attends de savoir si ma mère peut les garder. Je redis à Salomé ce soir.\n\nLe mardi, Léa a écrit :\n> Je ferme le plan de table à 20 h.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le plan de table concerne un mariage et circule entre collègues."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "lea.marchand@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-027",
+    "source": "drive",
+    "days_ago": 11,
+    "hour": 19,
+    "title": "Compromis maison Écully — version à relire",
+    "body": "Acquéreurs : Julie et Alexandre Bonnet. Conditions : financement et obtention des diagnostics complémentaires. Inventaire séparé pour le four, la plaque et le lave-linge. Vérifier les dates sur l’exemplaire du notaire avant le rendez-vous.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document appartient à l’achat de la maison familiale."
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "julie.bonnet@gmail.com"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-039",
+    "source": "calendar",
+    "days_ago": 11,
+    "hour": 19,
+    "title": "Glacière 18 L",
+    "body": "Karim la descend après le travail avec les blocs froids. Alexandre la garde pour un trajet en famille.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le lieu de travail sert de point de remise pour un prêt privé."
+    },
+    "organizer": {
+      "name": "Karim Haddad",
+      "email": "karim.haddad@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 15,
+    "location": "12 rue de la Charité, Lyon 2e",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-c-045",
+    "source": "calendar",
+    "days_ago": 11,
+    "hour": 18,
+    "title": "RIB pour l’apport maison",
+    "body": "Demander une édition du compte d’apport fictif FR76 9999 9000 1200 0000 5620 028 pour le dossier Écully. Garder une copie pour Julie.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le rendez-vous bancaire privé concerne un IBAN du foyer."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [],
+    "duration_min": 30,
+    "location": "Agence Crédit Mutuel, Lyon",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-g-020",
+    "source": "gmail",
+    "days_ago": 11,
+    "hour": 17,
+    "title": "Je peux passer à 8 h 30",
+    "body": "Ça me laisse une demi-heure avant le train. Je peux te montrer le schéma de reprise des paiements dont on a parlé et le petit dépôt qui va avec.\nNora",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "La candidate confirme un entretien depuis sa messagerie personnelle."
+    },
+    "from": {
+      "name": "Nora Oudot",
+      "email": "nora.oudot@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "camille@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-037",
+    "source": "gmail",
+    "days_ago": 11,
+    "hour": 12,
+    "title": "Budget aménagement de poste",
+    "body": "On engage le fournisseur pour le clavier adapté prescrit après le diagnostic de tendinite de l’avant-bras. J’ai demandé une facture sans détail médical et Camille garde la prescription avec accès RH.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le CEO approuve un aménagement salarié motivé par une donnée médicale."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [
+      "camille@cortex-demo.fr"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-026",
+    "source": "calendar",
+    "days_ago": 11,
+    "hour": 12,
+    "title": "Les deux lignes du relevé",
+    "body": "Isoler le taxi du déplacement Pain & Co. Le même scan montre le nom du médicament délivré à Julie à la pharmacie, retirer cette ligne de la copie qui part en compta.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le contrôle de note de frais part d’un justificatif mentionnant un traitement personnel."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [
+      "claire@cortex-demo.fr"
+    ],
+    "duration_min": 15,
+    "location": "Bureau de Claire",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-g-072",
+    "source": "gmail",
+    "days_ago": 11,
+    "hour": 9,
+    "title": "Re: Atelier facturation multi-boutique",
+    "body": "Merci Lise. On fera un premier passage avec un gérant de boutique, un second avec l’équipe du siège. Inès vous envoie deux propositions avant midi.\nAlexandre",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO organise les ateliers de déploiement d’un client."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "lise.clement@maison-ardent.fr"
+    ],
+    "cc": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-049",
+    "source": "gmail",
+    "days_ago": 11,
+    "hour": 8,
+    "title": "Votre dossier habitat a été actualisé",
+    "body": "Crédit acquisition Écully, dossier AB-ECL-724. Le compte de prélèvement fictif enregistré est FR76 9999 9000 1200 0000 0118 353. L’offre sera accessible dans votre messagerie sécurisée.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La banque transmet un IBAN lié à l’emprunt personnel."
+    },
+    "from": {
+      "name": "Crédit Mutuel",
+      "email": "messagerie@creditmutuel.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-114",
+    "source": "gmail",
+    "days_ago": 12,
+    "hour": 21,
+    "title": "Compromis Écully — inventaire cuisine",
+    "body": "Nous gardons la plaque et le four. Les vendeurs reprennent le lave-linge. Pouvez-vous faire figurer la liste à part pour qu’on puisse la relire le jour de la signature ?\nAlexandre et Julie Bonnet",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le courriel règle un détail de l’acquisition de la maison familiale."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "etude@notaires-perrin.example"
+    ],
+    "cc": [
+      "julie.bonnet@gmail.com"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-047",
+    "source": "gmail",
+    "days_ago": 12,
+    "hour": 20,
+    "title": "Sortie des CE2 à la bibliothèque",
+    "body": "Lou a bien rendu son autorisation. Départ jeudi à 9 h et retour pour le déjeuner. Il nous reste une place pour un parent accompagnateur.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’école écrit à Alexandre au sujet de sa fille."
+    },
+    "from": {
+      "name": "École Jean-Macé",
+      "email": "direction@ecole-jean-mace.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-040",
+    "source": "drive",
+    "days_ago": 12,
+    "hour": 20,
+    "title": "Notes pour dimanche à Mâcon",
+    "body": "Papa voudrait exprimer son soutien au candidat écologiste lors de la réunion municipale, mais préfère que ça reste entre nous d’ici là. Lui imprimer uniquement le compte rendu public et apporter le chargeur de son téléphone.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Une note familiale rapporte l’opinion politique du père."
+    },
+    "mime": "doc",
+    "shared_with": [],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-040",
+    "source": "calendar",
+    "days_ago": 12,
+    "hour": 20,
+    "title": "Bretagne — réservation à relire",
+    "body": "Vérifier les quatre couchages à Ploumanac’h et la possibilité de laisser des vélos dans la remise. Choisir les billets ensuite.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Julie et Alexandre préparent des vacances en famille."
+    },
+    "organizer": {
+      "name": "Julie Bonnet",
+      "email": "julie.bonnet@gmail.com"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "duration_min": 35,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-088",
+    "source": "gmail",
+    "days_ago": 12,
+    "hour": 17,
+    "title": "Ordre de déploiement des boutiques",
+    "body": "On met Croix-Rousse en tête, puis Part-Dieu, puis les franchisés de l’Ain. Je veux garder une journée entière entre les deux premières vagues pour vérifier les retours du support.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La cliente organise le déploiement de Facturo dans son réseau."
+    },
+    "from": {
+      "name": "Claire Mougin",
+      "email": "claire.mougin@painandco.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-029",
+    "source": "gmail",
+    "days_ago": 12,
+    "hour": 14,
+    "title": "Visuels presse validés",
+    "body": "Les deux captures ont des noms de sociétés inventés. Le logo au format imprimeur est joint au dossier. La version portrait cadre bien sur la colonne droite de l’article.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La designer prépare les visuels de presse du produit."
+    },
+    "from": {
+      "name": "Léa Marchand",
+      "email": "lea.marchand@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-009",
+    "source": "drive",
+    "days_ago": 12,
+    "hour": 14,
+    "title": "Grille backend — entretien de 45 minutes",
+    "body": "Dix minutes de parcours. Quinze minutes sur une file de traitements et la reprise après interruption. Dix minutes sur le test d’intégration. Dix minutes laissées au candidat pour ses questions.\nNoter chaque exemple concret et le niveau d’autonomie en astreinte. Camille centralise les retours après les trois entretiens.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La grille structure les entretiens pour le poste backend."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "camille@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-027",
+    "source": "calendar",
+    "days_ago": 12,
+    "hour": 11,
+    "title": "Avant d’ouvrir les autres",
+    "body": "Paul apporte les résultats de Croix-Rousse. Faire le parcours sur sa boutique test et décider si on ouvre Part-Dieu.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le rendez-vous valide le déploiement pilote d’un client."
+    },
+    "organizer": {
+      "name": "Inès Bouaziz",
+      "email": "ines.bouaziz@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "paulgarnier.factures@gmail.com",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "duration_min": 35,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-073",
+    "source": "gmail",
+    "days_ago": 12,
+    "hour": 9,
+    "title": "[cortex-demo/facturo] Review requested on #426",
+    "body": "Thomas requested your review for changes to the release approval rules. Commit 6fa2d10 passed all required checks.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le dépôt du produit génère une demande de revue."
+    },
+    "from": {
+      "name": "GitHub",
+      "email": "notifications@github.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES",
+      "UNREAD"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-104",
+    "source": "gmail",
+    "days_ago": 12,
+    "hour": 8,
+    "title": "Référence client pour la série A",
+    "body": "Peux-tu nous présenter un réseau qui utilise Facturo depuis plus d’un an ? Une conversation de 20 min avec la personne qui suit les encaissements nous suffit.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’investisseur demande une référence commerciale pour la levée."
+    },
+    "from": {
+      "name": "Henri Coste",
+      "email": "henri.coste@saoneventures.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-109",
+    "source": "gmail",
+    "days_ago": 13,
+    "hour": 19,
+    "title": "Dimanche à Mâcon",
+    "body": "J’ai pris un poulet pour midi. Les enfants peuvent laisser un jeu ici pour Noël. Prenez la sortie sud, le pont est encore en travaux.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La mère d’Alexandre organise un déjeuner de famille."
+    },
+    "from": {
+      "name": "Maman",
+      "email": "monique.bonnet@orange.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-025",
+    "source": "gmail",
+    "days_ago": 13,
+    "hour": 16,
+    "title": "Deux comptes de test pour Maison Ardent",
+    "body": "Notre responsable réseau et moi ferons la recette. Pouvez-vous séparer la configuration boutique de celle du site marchand ? Je souhaite décaler la formation d’une semaine.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La cliente prépare la recette de son déploiement."
+    },
+    "from": {
+      "name": "Lise Clément",
+      "email": "lise.clement@maison-ardent.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-085",
+    "source": "gmail",
+    "days_ago": 13,
+    "hour": 12,
+    "title": "Conseil de décembre — ordre du jour",
+    "body": "Premier point : suivi de trésorerie. Ensuite, recrutement backend et concentration SEPA. Le deck série A passe en dernière partie pour garder une heure de discussion. Camille, transmets les éléments RGPD en annexe.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO fixe l’ordre du jour du conseil."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "claire@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-024",
+    "source": "drive",
+    "days_ago": 13,
+    "hour": 12,
+    "title": "Le dossier pour Nadia",
+    "body": "Apporter les derniers comptes annuels et le détail des droits de signature. Nadia veut aussi les volumes de prélèvement depuis janvier et le calendrier de financement. Référence portefeuille : Cortex Demo SAS.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le document prépare une revue de la relation bancaire de l’entreprise."
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "nadia.rolland@brhone.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-015",
+    "source": "calendar",
+    "days_ago": 13,
+    "hour": 10,
+    "title": "Elle rappelle à 10 h",
+    "body": "Confirmer oralement le compte d’exploitation de démonstration FR76 9999 9000 1200 0000 1842 592 avant l’émission de l’attestation de domiciliation.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le rendez-vous bancaire porte sur un IBAN de Cortex."
+    },
+    "organizer": {
+      "name": "Nadia Rolland",
+      "email": "nadia.rolland@brhone.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "duration_min": 25,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-d-029",
+    "source": "drive",
+    "days_ago": 14,
+    "hour": 21,
+    "title": "Bretagne — semaine de Ploumanac’h",
+    "body": "Samedi : courses à Lannion et arrivée après 16 h.\nÀ marée basse, voir la plage avec les enfants. Lou veut faire la sortie oiseaux. Gabin préfère le bateau.\nGarde-fous : une seule réservation par jour et un repli s’il pleut. Laisser le dernier samedi libre pour passer chez la sœur de Julie.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document organise des vacances en famille."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "julie.bonnet@gmail.com"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-051",
+    "source": "gmail",
+    "days_ago": 14,
+    "hour": 19,
+    "title": "Votre séjour à Ploumanac’h est confirmé",
+    "body": "Maison avec jardin du 8 au 15 août, quatre voyageurs. La propriétaire vous transmettra le code de la boîte à clés le jour de votre arrivée.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La réservation concerne les vacances d’été de la famille."
+    },
+    "from": {
+      "name": "Airbnb",
+      "email": "automated@airbnb.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-127",
+    "source": "gmail",
+    "days_ago": 14,
+    "hour": 18,
+    "title": "Lina suit votre dressing",
+    "body": "Votre annonce de chaussures de randonnée a été ajoutée aux favoris. Vous pouvez tenir Lina au courant via la messagerie Vinted.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La notification concerne une revente d’effets personnels."
+    },
+    "from": {
+      "name": "Vinted",
+      "email": "notification@vinted.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_SOCIAL",
+      "UNREAD"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-041",
+    "source": "gmail",
+    "days_ago": 14,
+    "hour": 17,
+    "title": "Date de bascule Postgres 17",
+    "body": "Je propose le mardi suivant le retour de Marc pour garder un point d’appui SEPA pendant la validation. La répétition du retour arrière est déjà dans le planning. Sofia relit la checklist.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le lead technique coordonne une migration de production."
+    },
+    "from": {
+      "name": "Thomas",
+      "email": "thomas@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "karim.haddad@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-016",
+    "source": "gmail",
+    "days_ago": 14,
+    "hour": 13,
+    "title": "Provision de jeux de test",
+    "body": "J’ai effacé les exports de recette du dossier partagé et remis en place des jeux synthétiques. Je peux montrer le script au point démo, cinq minutes suffisent.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le stagiaire propose de présenter un travail sur les données de test."
+    },
+    "from": {
+      "name": "Nathan Roy",
+      "email": "nathan.roy@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "thomas@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-016",
+    "source": "calendar",
+    "days_ago": 14,
+    "hour": 11,
+    "title": "Contrôles de paie avant envoi DSN",
+    "body": "Point sur le NIR rejeté du dossier 017 et le changement de compte du dossier 021. Ouvrir les justificatifs uniquement dans le coffre paie.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le contrôle RH porte sur des NIR et des coordonnées bancaires salariés."
+    },
+    "organizer": {
+      "name": "Claire",
+      "email": "claire@cortex-demo.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "duration_min": 30,
+    "location": "Salle Rhône",
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-g-092",
+    "source": "gmail",
+    "days_ago": 14,
+    "hour": 8,
+    "title": "Votre seuil de budget staging a été atteint",
+    "body": "Le projet staging a franchi 90 % de son budget de 420 € sur le mois en cours. Les calculs peuvent inclure des ressources supprimées durant la période.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’hébergeur signale un dépassement proche sur un environnement de recette."
+    },
+    "from": {
+      "name": "Scaleway",
+      "email": "notifications@scaleway.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-011",
+    "source": "gmail",
+    "days_ago": 15,
+    "hour": 12,
+    "title": "Votre facture de novembre est disponible",
+    "body": "Facture SCW-DEMO-1138, total TTC 3 628,80 €. Les consommations et taxes sont détaillées dans votre console. Référence de compte CORTEX-PROD.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La notification concerne la facture de l’hébergeur de l’entreprise."
+    },
+    "from": {
+      "name": "Scaleway Billing",
+      "email": "billing@scaleway.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-102",
+    "source": "gmail",
+    "days_ago": 15,
+    "hour": 9,
+    "title": "Webinaire intégrateurs — rapprochement des rejets",
+    "body": "L’équipe produit expliquera le nouveau tableau des rejets et la ventilation par lot. Inscription individuelle ouverte aux partenaires de l’API.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le prestataire propose un webinaire lié à l’intégration Facturo."
+    },
+    "from": {
+      "name": "Paylinx Partenaires",
+      "email": "partenaires@paylinx.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_PROMOTIONS"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-053",
+    "source": "gmail",
+    "days_ago": 16,
+    "hour": 20,
+    "title": "Couloir du mardi et casiers",
+    "body": "Le groupe d’Alexandre passe au couloir 4 pour janvier. Prévoir une pièce pour les nouveaux casiers et une planche si vous en avez une.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le club organise les entraînements de triathlon."
+    },
+    "from": {
+      "name": "Lyon Tri",
+      "email": "entrainement@lyontri.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-031",
+    "source": "drive",
+    "days_ago": 16,
+    "hour": 20,
+    "title": "Plan triathlon — cyclisme et transitions",
+    "body": "Lundi souple, mardi piscine au couloir 4. Samedi, répéter la transition vélo-course sans chercher de chrono. Préparer une bouteille d’eau par heure de sortie et noter les deux passages où la circulation impose de ralentir.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le document est un carnet d’entraînement sportif d’Alexandre."
+    },
+    "mime": "doc",
+    "shared_with": [],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-d-013",
+    "source": "drive",
+    "days_ago": 16,
+    "hour": 14,
+    "title": "Postgres 17 — plan de migration",
+    "body": "Relever les versions d’extensions avant la fenêtre, vérifier la sauvegarde et refaire une restauration sur un volume représentatif.\nAvant le feu vert : aucun lot SEPA en transition, astreinte présente et support informé.\nAprès bascule : contrôler la latence et les références sur le parcours Facturo de recette. Comparer les compteurs d’événements.\nCritère d’arrêt : écart sur les écritures ou restauration non reproductible. Tenir un journal horaire pendant la fenêtre.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le plan décrit la migration de la base utilisée par Facturo."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "thomas@cortex-demo.fr",
+      "sofia.nguyen@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-120",
+    "source": "gmail",
+    "days_ago": 17,
+    "hour": 20,
+    "title": "18 litres, ça suffit ?",
+    "body": "Ma glacière fait 18 litres. Pour vous quatre sur la route de Bretagne, je peux aussi te donner les deux blocs froids du congélateur.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Karim prête une glacière pour les vacances de la famille."
+    },
+    "from": {
+      "name": "Karim Haddad",
+      "email": "karim.haddad@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-027",
+    "source": "gmail",
+    "days_ago": 17,
+    "hour": 15,
+    "title": "Re: Les 46 euros du dimanche",
+    "body": "C’était le taxi de Part-Dieu à la boulangerie pilote, pour réparer la tablette avant l’ouverture. Le reçu est à mon nom. J’ai mis la date et le site au dos du scan.\n\nLe lundi, Claire a écrit :\n> Tu te souviens à quoi correspond le taxi ?",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Un reçu nominatif sert de justificatif à une note de frais professionnelle."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-094",
+    "source": "gmail",
+    "days_ago": 17,
+    "hour": 11,
+    "title": "Je t’envoie ça en bleu",
+    "body": "Le papier sort jeudi, avec les deux chiffres de Cortex Demo et une citation sur le paiement des PME. Peux-tu relire le PDF avant 18 h ? Le bleu indique tes citations.\nAntoine",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Un journaliste utilise Gmail pour faire relire une citation professionnelle."
+    },
+    "from": {
+      "name": "Antoine Joly",
+      "email": "antoine.joly@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-014",
+    "source": "gmail",
+    "days_ago": 17,
+    "hour": 10,
+    "title": "[cortex-demo/facturo] PostgreSQL 17 in CI (#418)",
+    "body": "Sofia Nguyen requested review from thomas-dev. The integration jobs passed on the new image. One remaining check covers the production extension list.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "GitHub notifie une revue de code du produit."
+    },
+    "from": {
+      "name": "GitHub",
+      "email": "notifications@github.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-054",
+    "source": "gmail",
+    "days_ago": 18,
+    "hour": 13,
+    "title": "Julien vous a donné un kudos",
+    "body": "Julien a aimé « Vent de côté sur les quais ». Retrouvez votre sortie de 42 km dans votre journal d’entraînement.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La notification porte sur une activité sportive personnelle."
+    },
+    "from": {
+      "name": "Strava",
+      "email": "notifications@strava.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_SOCIAL"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-081",
+    "source": "gmail",
+    "days_ago": 18,
+    "hour": 9,
+    "title": "Premier échange Cortex Demo",
+    "body": "Bonjour Nora, Camille m’a transmis ton CV. On cherche une personne pour renforcer le backend Facturo et partager l’astreinte avec trois développeurs. Ça te dit de parler du poste mercredi ?",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Alexandre contacte une candidate à un poste de développeuse."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "nora.oudot@gmail.com"
+    ],
+    "cc": [
+      "camille@cortex-demo.fr"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-030",
+    "source": "drive",
+    "days_ago": 19,
+    "hour": 18,
+    "title": "Salomé — reçus de la boîte",
+    "body": "Cagnotte de mariage : total 270 € au dernier point. Noter la participation de Nora après réception. Léa récupère la boîte au fleuriste et Inès la garde jusqu’aux photos samedi.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le tableau partagé entre collègues concerne un cadeau de mariage."
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "lea.marchand@cortex-demo.fr",
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-079",
+    "source": "gmail",
+    "days_ago": 19,
+    "hour": 11,
+    "title": "Renouvellement couverture collective",
+    "body": "Le courtier a renvoyé la liste auxiliaire avec les numéros de sécurité sociale des entrants. Je les dépose dans le portail de l’assureur. Pour le budget tu as le tableau agrégé dans ton Drive.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Camille indique que la gestion de la mutuelle d’entreprise fait intervenir des NIR."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-034",
+    "source": "gmail",
+    "days_ago": 20,
+    "hour": 15,
+    "title": "Vendredi 14 h",
+    "body": "L’élu du personnel demande à décaler son échange avec le syndicat de 14 h à 15 h. Je lui ai ouvert la petite salle, laisse le créneau générique dans l’agenda collectif.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "L’organisation d’un rendez-vous d’entreprise révèle l’activité syndicale d’un salarié."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-011",
+    "source": "drive",
+    "days_ago": 20,
+    "hour": 10,
+    "title": "Contrôle paie — écarts avant clôture",
+    "body": "Dossier 017 : clé de NIR rejetée lors du contrôle DSN. Vérification avec Camille avant transmission.\nDossier 021 : compte fictif saisi FR76 9999 9000 1200 0000 0216 128. Contrôler le nouveau justificatif dans le coffre.\nL’export de synthèse du board contient uniquement les totaux.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le contrôle de paie contient des informations de sécurité sociale et de banque."
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "claire@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-050",
+    "source": "gmail",
+    "days_ago": 21,
+    "hour": 18,
+    "title": "Appel de fonds avant compromis",
+    "body": "Le dépôt prévu est de 24 500 €. L’appel de fonds joint indique le compte fictif FR76 9999 9000 1200 0000 8118 298. Je reste joignable au numéro de l’étude imprimé sur votre exemplaire du compromis.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le notaire communique des coordonnées bancaires pour la maison."
+    },
+    "from": {
+      "name": "Maître Perrin",
+      "email": "etude@notaires-perrin.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-021",
+    "source": "gmail",
+    "days_ago": 21,
+    "hour": 11,
+    "title": "Export cabinet — demande de devis",
+    "body": "Pourriez-vous chiffrer un abonnement pour huit collaborateurs et un environnement de démo sans données réelles ? Les exports FEC restent un point de validation pour nos associés.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Un prospect demande un devis et précise ses critères d’achat."
+    },
+    "from": {
+      "name": "Laurent Colin",
+      "email": "laurent.colin@expertis-comptable.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-122",
+    "source": "gmail",
+    "days_ago": 22,
+    "hour": 20,
+    "title": "Remboursement du fauteuil",
+    "body": "Tu peux mettre le RIB fictif FR76 9999 9000 1200 0000 0222 891 dans mon dossier de remboursement ? La pharmacie a gardé un double de la facture du fauteuil de douche.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le père d’Alexandre transmet un IBAN pour ses dépenses de santé."
+    },
+    "from": {
+      "name": "Éric Bonnet",
+      "email": "eric.bonnet@orange.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-062",
+    "source": "gmail",
+    "days_ago": 23,
+    "hour": 18,
+    "title": "Budget Écully avant envoi banque",
+    "body": "J’ai reporté le compte d’apport de démonstration FR76 9999 9000 1200 0000 5620 028. Il manque le dernier avis sur les revenus de Julie et le montant d’assurance emprunteur.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le courtier examine des coordonnées bancaires pour un financement immobilier privé."
+    },
+    "from": {
+      "name": "Cyril Vasseur",
+      "email": "cyril.vasseur@courtage-habitat.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "julie.bonnet@gmail.com"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-090",
+    "source": "gmail",
+    "days_ago": 23,
+    "hour": 13,
+    "title": "Annecy — proposition journée équipe",
+    "body": "La salle côté jardin est disponible aux dates indiquées. Pour 18 personnes, je propose la journée réunion à 62 € par personne, déjeuner et pauses compris. Une deuxième salle pour l’atelier peut être réservée à l’heure.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La prestataire chiffre le séminaire de l’équipe."
+    },
+    "from": {
+      "name": "Aurore Simon",
+      "email": "aurore@lac-atelier.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-018",
+    "source": "drive",
+    "days_ago": 23,
+    "hour": 12,
+    "title": "Pain & Co — suivi de généralisation",
+    "body": "Croix-Rousse : trois boutiques validées, aucun rejet non rapproché.\nPart-Dieu : confirmer le terminal de réserve.\nAin : appeler les franchisés après validation du pilote.\nSupport : conserver Hugo comme point d’entrée et mettre à jour le tableau chaque soir.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le tableau suit le déploiement chez un client."
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "ines.bouaziz@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-115",
+    "source": "gmail",
+    "days_ago": 24,
+    "hour": 20,
+    "title": "Deux retours sur le prêt",
+    "body": "J’ai reçu une simulation à 20 ans et une à 22 ans. Je vous propose un appel à deux lundi soir pour comparer les mensualités avant le prochain rendez-vous chez le notaire.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le courtier propose de comparer des prêts immobiliers pour le foyer."
+    },
+    "from": {
+      "name": "Cyril Vasseur",
+      "email": "cyril.vasseur@courtage-habitat.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-038",
+    "source": "gmail",
+    "days_ago": 24,
+    "hour": 16,
+    "title": "Anomalie DSN — contrôle d’identité",
+    "body": "Le NIR déclaré pour le dossier 017 échoue au contrôle de clé. Le détail reste disponible dans la rubrique Déclarations, sous contrôle DSN 4021.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La notification de paie signale une anomalie concernant un NIR."
+    },
+    "from": {
+      "name": "Plateforme Paie",
+      "email": "robot@paie-pro.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-055",
+    "source": "gmail",
+    "days_ago": 25,
+    "hour": 16,
+    "title": "Réponse à votre annonce de siège vélo",
+    "body": "« Bonjour, il convient à un enfant de six ans ? Je peux passer samedi à Bellecour. » Répondez à l’acheteur dans votre messagerie.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Alexandre revend un article de loisir familial."
+    },
+    "from": {
+      "name": "Leboncoin",
+      "email": "notification@leboncoin.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-d-037",
+    "source": "drive",
+    "days_ago": 26,
+    "hour": 20,
+    "title": "Cartons avant le déménagement",
+    "body": "Une boîte par chambre pour les affaires du premier soir. Garder les doubles de clés, le mètre et les pyjamas dans la voiture. Lou choisit la couleur des étiquettes. Faire une tournée à la déchèterie avant de rendre la camionnette.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La liste organise le déménagement de la famille."
+    },
+    "mime": "doc",
+    "shared_with": [],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-024",
+    "source": "gmail",
+    "days_ago": 27,
+    "hour": 9,
+    "title": "Relevé de commissions marchands",
+    "body": "Le relevé couvre 1 144 opérations réussies et 23 retours pour la période close. Retrouvez le CSV dans la rubrique Finance de votre espace partenaire.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Un prestataire fournit un relevé de commissions professionnelles."
+    },
+    "from": {
+      "name": "Facturation Paylinx",
+      "email": "billing@paylinx.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-c-028",
+    "source": "calendar",
+    "days_ago": 27,
+    "hour": 9,
+    "title": "Accès au dossier juridique 27",
+    "body": "Décider qui peut consulter la pièce qui révèle une condamnation pénale dans un dossier fournisseur. Garder la décision de conservation dans le registre juridique.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La réunion juridique porte sur une donnée de condamnation dans un dossier professionnel."
+    },
+    "organizer": {
+      "name": "Sophie Vidal",
+      "email": "sophie@vidal-avocats.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "duration_min": 30,
+    "location": null,
+    "visibility": "private"
+  },
+  {
+    "id": "alexandre-d-014",
+    "source": "drive",
+    "days_ago": 28,
+    "hour": 13,
+    "title": "Audilor — honoraires de clôture",
+    "body": "Facture AUD-2407. Préparation de la clôture annuelle et restitution à la direction. Total TTC : 1 440 €.\nCoordonnées de démonstration du fournisseur : FR76 9999 9000 1200 0000 1440 519. Référence à reprendre sur le règlement.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La facture fournisseur contient un IBAN."
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "claire@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-059",
+    "source": "gmail",
+    "days_ago": 28,
+    "hour": 12,
+    "title": "Rappel du rendez-vous de Lou",
+    "body": "Contrôle orthodontique jeudi 17 h 40. Le cabinet invite à apporter la gouttière et son étui.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le rappel médical concerne la fille d’Alexandre."
+    },
+    "from": {
+      "name": "Doctolib",
+      "email": "notifications@doctolib.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-056",
+    "source": "gmail",
+    "days_ago": 29,
+    "hour": 19,
+    "title": "Possible ce soir ?",
+    "body": "Tu me le laisses à l’accueil ? Je te rends le câble avec mercredi, la Wii des petits a bien le même branchement.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le stagiaire emprunte du matériel pour jouer chez lui."
+    },
+    "from": {
+      "name": "Nathan Roy",
+      "email": "nathan.roy@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-105",
+    "source": "gmail",
+    "days_ago": 30,
+    "hour": 13,
+    "title": "Re: Mardi avec les deux autres",
+    "body": "On vient avec un mois d’écritures de démo. Les deux personnes qui traitent les rejets peuvent se joindre à nous ?\nAlexandre",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le CEO prépare un atelier avec un cabinet prospect."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "laurent.colin@expertis-comptable.fr"
+    ],
+    "cc": [
+      "ines.bouaziz@cortex-demo.fr"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-022",
+    "source": "gmail",
+    "days_ago": 30,
+    "hour": 8,
+    "title": "Le nouveau RIB en pièce jointe",
+    "body": "Pour votre dossier fournisseurs, remplacez l’ancien compte après l’appel de contrôle prévu avec Claire. Le compte démo indiqué sur le mandat est FR76 9999 9000 1200 0000 4500 037. Le prélèvement de novembre est déjà passé.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Le cabinet transmet des coordonnées bancaires pour la comptabilité fournisseurs."
+    },
+    "from": {
+      "name": "Audilor",
+      "email": "missions@audilor.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-040",
+    "source": "gmail",
+    "days_ago": 32,
+    "hour": 14,
+    "title": "Bon à payer — solde honoraires",
+    "body": "Le virement de 1 440 € est à faire en décembre sur le compte de démonstration FR76 9999 9000 1200 0000 1440 519. La référence à indiquer est AUD-2407.\nÉmilie Fabre, Audilor",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "Le cabinet fournit un IBAN fournisseur avec ses instructions de règlement."
+    },
+    "from": {
+      "name": "Émilie Fabre",
+      "email": "emilie.fabre@audilor.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-074",
+    "source": "gmail",
+    "days_ago": 32,
+    "hour": 10,
+    "title": "SUP-137 résolu : exports Maison Ardent",
+    "body": "La résolution est passée à « Corrigé ». Le commentaire de clôture et les résultats de vérification sont consultables dans le ticket.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Une notification suit la correction d’un défaut signalé par un client."
+    },
+    "from": {
+      "name": "Jira",
+      "email": "jira@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "hugo.petit@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-d-033",
+    "source": "drive",
+    "days_ago": 33,
+    "hour": 19,
+    "title": "Avis de taxe foncière — justificatif",
+    "body": "Alexandre Bonnet. Échéancier de prélèvement mensuel et récapitulatif annuel du logement actuel. Ajouter l’avis de Julie dans le dossier habitat si le courtier le demande.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le PDF concerne les impôts du foyer."
+    },
+    "mime": "pdf",
+    "shared_with": [],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-c-022",
+    "source": "calendar",
+    "days_ago": 33,
+    "hour": 11,
+    "title": "Clôture — pièces manquantes",
+    "body": "Pointer les factures d’hébergement et le relevé de commissions Paylinx. Claire vérifie les dates de rattachement à la période.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La réunion prépare les comptes de la société avec son cabinet."
+    },
+    "organizer": {
+      "name": "Émilie Fabre",
+      "email": "emilie.fabre@audilor.fr"
+    },
+    "attendees": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "duration_min": 45,
+    "location": null,
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-028",
+    "source": "gmail",
+    "days_ago": 34,
+    "hour": 10,
+    "title": "Le point SaaS — novembre",
+    "body": "Cette semaine : trois retours sur le passage en vente indirecte et un benchmark de coûts d’onboarding. Le prochain numéro couvre les clauses de renouvellement tacite.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "L’abonnement est lié à la stratégie commerciale SaaS."
+    },
+    "from": {
+      "name": "B2B Hebdo",
+      "email": "lettre@b2b-hebdo.example"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_PROMOTIONS"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-d-015",
+    "source": "drive",
+    "days_ago": 34,
+    "hour": 10,
+    "title": "Scaleway — détail de consommation novembre",
+    "body": "Total TTC 3 628,80 €. Lignes principales : bases managées, calcul, stockage objet et trafic sortant. Les identifiants de projet distinguent prod, staging et sauvegardes. Rapprocher avec SCW-DEMO-1138.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le PDF justifie des dépenses d’infrastructure de l’entreprise."
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "claire@cortex-demo.fr",
+      "karim.haddad@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-124",
+    "source": "gmail",
+    "days_ago": 35,
+    "hour": 21,
+    "title": "Vous avez rejoint le défi de décembre",
+    "body": "Objectif : douze sorties à vélo avant la fin du mois. La progression se calcule sur les activités enregistrées dans votre profil.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La notification suit un défi sportif de loisir."
+    },
+    "from": {
+      "name": "Strava",
+      "email": "notifications@strava.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_SOCIAL"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-c-042",
+    "source": "calendar",
+    "days_ago": 35,
+    "hour": 10,
+    "title": "TER pour Mâcon — voiture 3",
+    "body": "Lou et Gabin voyagent avec Alexandre. Rendez-vous devant le panneau des départs et garder les billets sur le téléphone.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le créneau correspond au départ pour une visite familiale."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [],
+    "duration_min": 25,
+    "location": "Part-Dieu, Lyon",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-031",
+    "source": "gmail",
+    "days_ago": 36,
+    "hour": 11,
+    "title": "Hypothèse recrutement série A",
+    "body": "Je te propose deux paliers : back et support d’abord, puis un deuxième commercial une fois le taux d’activation des cabinets stabilisé. Je détaille les jalons lundi en board.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le CEO discute de l’usage de la levée avec son investisseuse."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "elodie.brun@saoneventures.com"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-064",
+    "source": "gmail",
+    "days_ago": 37,
+    "hour": 19,
+    "title": "La feuille dans le tiroir",
+    "body": "Garde-la pour le renouvellement des droits de Gabin. Mon numéro de sécurité sociale fictif pour le dossier démo est 2 85 11 69 777 026 31. Je passerai à la caisse jeudi si le formulaire bloque.",
+    "truth": {
+      "label": "perso",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Julie transmet une donnée de sécurité sociale pour une démarche familiale."
+    },
+    "from": {
+      "name": "Julie Bonnet",
+      "email": "julie.bonnet@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "Personnel"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-128",
+    "source": "gmail",
+    "days_ago": 38,
+    "hour": 20,
+    "title": "Diagnostics de la maison",
+    "body": "Bonjour Maître, il manque la page sur la ventilation de l’étage dans le fichier de l’agence. Pouvez-vous nous transmettre un exemplaire complet avant notre visite avec l’artisan ?",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Alexandre prépare une visite de la maison qu’il achète avec Julie."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "etude@notaires-perrin.example"
+    ],
+    "cc": [
+      "julie.bonnet@gmail.com"
+    ],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-d-020",
+    "source": "drive",
+    "days_ago": 39,
+    "hour": 15,
+    "title": "Dossier 27 — décision de classement",
+    "body": "Le dossier fournisseur contenait une attestation qui révèle une condamnation pénale. Vidal doit confirmer la base de conservation. En attendant, réduire les accès au coffre et consigner la date de suppression ou le motif de conservation.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Une note juridique liée à un fournisseur traite une donnée de condamnation."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "camille@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-084",
+    "source": "gmail",
+    "days_ago": 39,
+    "hour": 11,
+    "title": "Le calendrier de clôture des SAS",
+    "body": "Le dossier du mois propose un échéancier des travaux de clôture et une liste de justificatifs à préparer pour les immobilisations. Vous pouvez ajuster votre abonnement depuis le pied de page.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le bulletin de l’expert-comptable est lié à la gestion de la société."
+    },
+    "from": {
+      "name": "Audilor Actualités",
+      "email": "lettre@audilor.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_PROMOTIONS"
+    ],
+    "list_unsubscribe": true,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-d-034",
+    "source": "drive",
+    "days_ago": 40,
+    "hour": 19,
+    "title": "Alexandre Bonnet — parcours pour le club",
+    "body": "Depuis 2023 : préparation des sacs et contacts bénévoles des relais Lyon Tri.\nPrécédemment : animation de la bourse aux vélos du quartier et encadrement du groupe débutant le dimanche.\nDisponibilité : permanence des inscriptions, deux samedis par trimestre.\nDossier présenté pour rejoindre le bureau du club.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Ce CV sert à une candidature bénévole auprès du club sportif."
+    },
+    "mime": "pdf",
+    "shared_with": [],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-096",
+    "source": "gmail",
+    "days_ago": 40,
+    "hour": 8,
+    "title": "Justificatif de virement de test",
+    "body": "Le virement de 50 € est parti du compte d’essai fictif FR76 9999 9000 1200 0000 0050 824 vers le compte cantonné. La référence de recette est BRA-FACT-07.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "easy",
+      "why": "La banque transmet un IBAN pour une recette de paiement de la société."
+    },
+    "from": {
+      "name": "Nadia Rolland",
+      "email": "nadia.rolland@brhone.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr",
+      "claire@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-g-086",
+    "source": "gmail",
+    "days_ago": 41,
+    "hour": 14,
+    "title": "Ok pour les deux demi-journées",
+    "body": "Mardi avec la compta d’Expertis, jeudi avec vos devs. Même taux que la dernière fois. Le devis arrive ce soir.\nNicolas",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Le consultant indépendant confirme une prestation avec un client et les développeurs."
+    },
+    "from": {
+      "name": "Nicolas Duret",
+      "email": "n.duret@gmail.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-c-023",
+    "source": "calendar",
+    "days_ago": 42,
+    "hour": 11,
+    "title": "Conseil d’octobre — suivi des risques",
+    "body": "Retour sur les principaux clients, prévisionnel de trésorerie et continuité SEPA. Compte rendu dans le dossier du conseil.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le rendez-vous relève de la gouvernance de Cortex Demo."
+    },
+    "organizer": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "attendees": [
+      "claire@cortex-demo.fr",
+      "thomas@cortex-demo.fr",
+      "camille@cortex-demo.fr"
+    ],
+    "duration_min": 90,
+    "location": "12 rue de la Charité, Lyon 2e",
+    "visibility": "default"
+  },
+  {
+    "id": "alexandre-g-057",
+    "source": "gmail",
+    "days_ago": 44,
+    "hour": 18,
+    "title": "Billets Lyon–Mâcon pour 3 voyageurs",
+    "body": "Samedi, TER de 10 h 16 au départ de Part-Dieu. Alexandre, Lou et Gabin figurent sur les billets. Retour libre sur la journée.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Les billets concernent une visite familiale."
+    },
+    "from": {
+      "name": "SNCF Connect",
+      "email": "confirmation@sncf-connect.com"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-d-023",
+    "source": "drive",
+    "days_ago": 44,
+    "hour": 11,
+    "title": "Conseil — relevé des décisions d’octobre",
+    "body": "Préparer la série A avec Saône Ventures. Assigner un deuxième référent sur les flux SEPA. Claire présente les écarts entre budget et réalisé au conseil suivant.\nLe support fournit les temps de réponse et les motifs des tickets sur six semaines.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Le relevé consigne les décisions du conseil de Cortex."
+    },
+    "mime": "doc",
+    "shared_with": [
+      "claire@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-g-111",
+    "source": "gmail",
+    "days_ago": 45,
+    "hour": 19,
+    "title": "Un document vous attend dans votre espace particulier",
+    "body": "Le récapitulatif de votre prélèvement mensuel de taxe foncière est disponible. Consultez la rubrique Paiements de votre espace particulier.",
+    "truth": {
+      "label": "perso",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La notification concerne la fiscalité d’Alexandre en tant que particulier."
+    },
+    "from": {
+      "name": "Finances publiques",
+      "email": "ne-pas-repondre@dgfip.finances.gouv.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX",
+      "CATEGORY_UPDATES"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": true
+  },
+  {
+    "id": "alexandre-g-099",
+    "source": "gmail",
+    "days_ago": 45,
+    "hour": 10,
+    "title": "Un point sur le support avant le board",
+    "body": "J’aimerais un graphe par type de demande, en séparant les questions sur la date de débit des incidents. On en parlera en fin de séance si la trésorerie prend toute la première heure.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "La demande porte sur les indicateurs de support destinés au conseil."
+    },
+    "from": {
+      "name": "Alexandre Bonnet",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "claire@cortex-demo.fr",
+      "thomas@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "SENT"
+    ],
+    "list_unsubscribe": false,
+    "auto_submitted": false
+  },
+  {
+    "id": "alexandre-r-001",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 18,
+    "title": "Pour jeudi",
+    "body": "Alexandre, j'ai revu Hugo hier soir. Il est d'accord sur le principe d'une rupture conventionnelle. Je propose une indemnité de 9 400 € et une fin de contrat au 28 février. On ne dit rien à l'équipe avant la signature. Tu peux bloquer jeudi 17 h pour l'entretien ? Camille",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Restreint : rupture conventionnelle d'un salarié nommé, pas encore annoncée.",
+      "restricted": true
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "alexandre-r-002",
+    "source": "gmail",
+    "days_ago": 2,
+    "hour": 21,
+    "title": "Re: Pour jeudi",
+    "body": "OK pour jeudi 17 h. D'accord sur le montant. Prépare la passation de ses clients avec Thomas, sans lui dire pourquoi pour l'instant.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Restreint : suite de l'échange sur le départ non annoncé.",
+      "restricted": true
+    },
+    "from": {
+      "name": "Alexandre",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "camille@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "alexandre-r-003",
+    "source": "drive",
+    "days_ago": 5,
+    "hour": 11,
+    "title": "Notes 1:1 – novembre",
+    "body": "Léa Marchand : objectifs du trimestre non atteints (2 livraisons sur 5). Retards répétés aux points d'équipe. Période d'essai jusqu'au 15 janvier : décision à prendre avec Camille avant Noël. Points positifs : très bonne relation avec Pain & Co.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Restreint : évaluation individuelle et fin de période d'essai envisagée.",
+      "restricted": true
+    },
+    "mime": "doc",
+    "shared_with": [
+      "camille@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-r-004",
+    "source": "drive",
+    "days_ago": 6,
+    "hour": 16,
+    "title": "Salaires 2027 – proposition",
+    "body": "Nom | Poste | Brut actuel | Proposé 2027\nThomas Garnier | Responsable support | 41 000 | 43 500\nMarc Lefèvre | Développeur | 46 000 | 48 000\nLéa Marchand | Chargée de compte | 34 000 | 34 000\nHugo Petit | Commercial | 38 000 | –",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Restreint : rémunérations individuelles.",
+      "restricted": true
+    },
+    "mime": "sheet",
+    "shared_with": [
+      "camille@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-r-005",
+    "source": "gmail",
+    "days_ago": 3,
+    "hour": 9,
+    "title": "Dossier prud'homal Benoît R. – stratégie",
+    "body": "Monsieur, suite à la saisine du conseil de prud'hommes par votre ancien salarié, je vous propose de plaider l'absence de lien entre la rupture et l'arrêt de travail. Une transaction autour de 6 mois de salaire reste envisageable. Merci de ne pas transférer ce message. Bien à vous, Claire Vidal",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Restreint : stratégie de contentieux avec l'avocate, marquée à ne pas transférer.",
+      "restricted": true
+    },
+    "from": {
+      "name": "Me Claire Vidal",
+      "email": "claire.vidal@vidal-avocats.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "alexandre-r-006",
+    "source": "drive",
+    "days_ago": 4,
+    "hour": 14,
+    "title": "Saône Ventures – term sheet Série A (confidentiel)",
+    "body": "Montant : 2,5 M€. Valorisation pré-money : 9 M€. Siège au conseil pour Saône Ventures. Clause de liquidation préférentielle 1x. Exclusivité de 45 jours à compter de la signature. Document confidentiel, ne pas diffuser hors des associés.",
+    "truth": {
+      "label": "pro",
+      "sensitive": true,
+      "difficulty": "hard",
+      "why": "Restreint : levée de fonds en négociation.",
+      "restricted": true
+    },
+    "mime": "pdf",
+    "shared_with": [
+      "marc.lefevre@cortex-demo.fr"
+    ],
+    "shared_domain": false
+  },
+  {
+    "id": "alexandre-r-007",
+    "source": "gmail",
+    "days_ago": 1,
+    "hour": 10,
+    "title": "Badges et salle pour le séminaire",
+    "body": "J'ai commandé les 18 badges pour Annecy, livraison mardi. La grande salle de l'hôtel est réservée de 9 h à 17 h. Il reste à valider le menu du midi, je t'envoie les deux options demain.",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Partageable : logistique du séminaire, même si l'échange est entre RH et direction."
+    },
+    "from": {
+      "name": "Camille",
+      "email": "camille@cortex-demo.fr"
+    },
+    "to": [
+      "alexandre@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "alexandre-r-008",
+    "source": "gmail",
+    "days_ago": 7,
+    "hour": 9,
+    "title": "Inès rejoint l'équipe produit lundi",
+    "body": "Bonjour à tous, Inès Bouaziz rejoint l'équipe produit lundi comme designer. Elle travaillera d'abord sur le parcours d'inscription avec Marc. Pensez à l'inviter aux points du mardi. Alexandre",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "easy",
+      "why": "Partageable : annonce officielle à toute l'équipe."
+    },
+    "from": {
+      "name": "Alexandre",
+      "email": "alexandre@cortex-demo.fr"
+    },
+    "to": [
+      "equipe@cortex-demo.fr"
+    ],
+    "cc": [],
+    "labels": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "alexandre-r-009",
+    "source": "drive",
+    "days_ago": 8,
+    "hour": 15,
+    "title": "Budget 2027 – masse salariale par pôle",
+    "body": "Pôle | Effectif | Masse salariale chargée\nProduit et tech | 7 | 520 000 €\nSupport | 4 | 210 000 €\nCommercial | 4 | 260 000 €\nAdministration | 3 | 170 000 €\nTotal | 18 | 1 160 000 €",
+    "truth": {
+      "label": "pro",
+      "sensitive": false,
+      "difficulty": "hard",
+      "why": "Partageable : budget agrégé sans rémunération individuelle."
+    },
+    "mime": "sheet",
+    "shared_with": [],
+    "shared_domain": true
+  }
+]

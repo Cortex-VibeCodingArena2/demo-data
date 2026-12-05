@@ -1,0 +1,78 @@
+[
+  {
+    "id": "cloud-drift",
+    "days_ago": 1,
+    "from": "claire",
+    "to": [
+      "alexandre"
+    ],
+    "title": "Dérive cloud +12 % — alerte Finance",
+    "content": "Alexandre,\n\nLa facture cloud progresse de +12 % ce mois-ci à cause des environnements de staging laissés allumés la nuit.\nLa projection de trésorerie de février est à 162 400 € pour un seuil d'alerte de 150 000 € (trésorerie disponible : 184 250 €).\n\nClaire (Finance)",
+    "read_roles": [
+      "direction",
+      "finance"
+    ],
+    "metadata": {
+      "topic": "Trésorerie",
+      "treasury_available_eur": 184250,
+      "treasury_projection_feb_eur": 162400,
+      "treasury_threshold_eur": 150000,
+      "cloud_drift_pct": 12
+    }
+  },
+  {
+    "id": "sepa-bus-factor",
+    "days_ago": 2,
+    "from": "thomas",
+    "to": [
+      "marc",
+      "alexandre"
+    ],
+    "title": "Relais facturation SEPA avant ton départ en congés",
+    "content": "Marc,\n\n96 % des tickets et opérations sur la facturation SEPA passent uniquement par toi, et tu es absent la semaine prochaine.\nPeux-tu partager la procédure XML ISO 20022 et vérifier le ticket TECH-042 (documentation API SEPA) avant vendredi ?\n\nThomas (Tech)",
+    "read_roles": [
+      "tech",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Facturation SEPA",
+      "bus_factor_pct": 96,
+      "ticket_id": "TECH-042"
+    }
+  },
+  {
+    "id": "sepa-api-dup",
+    "days_ago": 2,
+    "from": "marc",
+    "to": [
+      "thomas"
+    ],
+    "title": "Doc API SEPA / relance TECH-042",
+    "content": "Thomas,\n\nJe crée la documentation API SEPA aujourd'hui (doublon potentiel avec le ticket TECH-042 déjà assigné au sprint Facturation SEPA).\n\nMarc Lefèvre",
+    "read_roles": [
+      "tech",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Facturation SEPA",
+      "ticket_id": "TECH-042"
+    }
+  },
+  {
+    "id": "client-rgpd-quarantine",
+    "days_ago": 1,
+    "from": "thomas",
+    "to": [
+      "camille"
+    ],
+    "title": "TR: Remboursement client avec IBAN en clair (à bloquer par le Data Cleaner)",
+    "content": "Camille,\n\nPour info un ticket support contenait en clair l'IBAN FR76 0000 0000 0000 0000 0000 000 et les téléphones 06 00 00 00 00 / 07 00 00 00 00.\nMerci de vérifier côté DPO la mise en quarantaine.\n\nThomas",
+    "read_roles": [
+      "dpo",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "RGPD"
+    }
+  }
+]

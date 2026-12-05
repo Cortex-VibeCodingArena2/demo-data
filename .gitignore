@@ -1,0 +1,4 @@
+node_modules/
+scripts/logs/
+scripts/secrets.local
+.env*

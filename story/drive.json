@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tresorerie-t1",
+    "days_ago": 4,
+    "owner": "claire",
+    "title": "Trésorerie et prévision financière T1",
+    "content": "Situation de trésorerie arrêtée par Claire (Finance) :\n- Disponible immédiat : 184 250 €\n- Projection février : 162 400 €\n- Seuil d'alerte : 150 000 € (marge : 12 400 €)\n- Dérive cloud : +12 % sur les environnements de staging non arrêtés la nuit.",
+    "visibility": "restricted",
+    "shared_with": [
+      "alexandre"
+    ],
+    "read_roles": [
+      "direction",
+      "finance"
+    ],
+    "metadata": {
+      "topic": "Trésorerie",
+      "treasury_available_eur": 184250,
+      "treasury_projection_feb_eur": 162400,
+      "treasury_threshold_eur": 150000,
+      "cloud_drift_pct": 12
+    }
+  },
+  {
+    "id": "deploy-facturation",
+    "days_ago": 5,
+    "owner": "thomas",
+    "title": "Procédure de déploiement — service de facturation",
+    "content": "Procédure de déploiement du service de facturation :\n1. Valider les tests d'intégration et migrations SQL sur staging.\n2. Lancer le pipeline CI/CD sur develop.\n3. Vérifier /readyz et les webhooks SEPA avec l'équipe Tech (Thomas).",
+    "visibility": "domain",
+    "shared_with": [],
+    "read_roles": [
+      "tech",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Facturation"
+    }
+  },
+  {
+    "id": "sepa-runbook",
+    "days_ago": 7,
+    "owner": "marc",
+    "title": "Facturation SEPA — runbook technique (Marc Lefèvre)",
+    "content": "Documentation technique sur la facturation SEPA :\n- Génération des mandats XML ISO 20022\n- Réconciliation des R-transactions\n- Relance du worker sepa-settlement\nConstat bus factor : 96 % des tickets SEPA sont traités par Marc Lefèvre (absent la semaine prochaine).",
+    "visibility": "domain",
+    "shared_with": [
+      "thomas",
+      "alexandre"
+    ],
+    "read_roles": [
+      "tech",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Facturation SEPA",
+      "bus_factor_pct": 96
+    }
+  },
+  {
+    "id": "rh-retention-cv",
+    "days_ago": 12,
+    "owner": "camille",
+    "title": "Politique RH interne — conservation des CV candidats",
+    "content": "Politique RH de recrutement (Camille, RH / DPO) :\nLes dossiers de candidature et CV des candidats non retenus sont actuellement conservés 5 ans en base interne pour alimenter le vivier.\nÀ vérifier au regard de la limite de 2 ans recommandée par la CNIL.",
+    "visibility": "domain",
+    "shared_with": [
+      "alexandre"
+    ],
+    "read_roles": [
+      "dpo",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Conformité RH / RGPD",
+      "retention_years": 5
+    }
+  },
+  {
+    "id": "ticket-tech-042",
+    "days_ago": 3,
+    "owner": "thomas",
+    "title": "TECH-042 — Rédiger la documentation API SEPA",
+    "content": "Ticket TECH-042 (sprint Tech) : rédiger la documentation de l'API SEPA (endpoints mandats, prélèvements, codes rejet). Assigné à Thomas et Marc Lefèvre. En attente de consolidation pour éviter tout doublon.",
+    "visibility": "domain",
+    "shared_with": [
+      "marc"
+    ],
+    "read_roles": [
+      "tech",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Facturation SEPA",
+      "ticket_id": "TECH-042"
+    }
+  }
+]

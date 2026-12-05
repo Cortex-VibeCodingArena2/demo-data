@@ -1,0 +1,46 @@
+[
+  {
+    "id": "comex-tresorerie",
+    "days_ago": 1,
+    "organizer": "alexandre",
+    "attendees": [
+      "claire"
+    ],
+    "title": "Point Direction & Finance — Trésorerie T1",
+    "description": "Ordre du jour : suivi de la trésorerie (184 250 € disponibles, projection février 162 400 €, seuil 150 000 €) et plan d’action sur la dérive cloud +12 %.",
+    "read_roles": [
+      "direction",
+      "finance"
+    ]
+  },
+  {
+    "id": "absence-marc",
+    "days_ago": -2,
+    "organizer": "marc",
+    "attendees": [
+      "thomas",
+      "camille"
+    ],
+    "title": "Congés Marc Lefèvre — Facturation SEPA sans suppléant",
+    "description": "Absence de Marc Lefèvre la semaine prochaine. Transfert prioritaire sur le module Facturation SEPA (96 % des tickets, ticket TECH-042).",
+    "read_roles": [
+      "tech",
+      "direction",
+      "dpo"
+    ]
+  },
+  {
+    "id": "revue-rgpd-rh",
+    "days_ago": -3,
+    "organizer": "camille",
+    "attendees": [
+      "alexandre"
+    ],
+    "title": "Audit conformité RH & RGPD — durée de conservation CV",
+    "description": "Mise en conformité de la politique interne (5 ans) avec les recommandations CNIL (2 ans maximum après le dernier contact).",
+    "read_roles": [
+      "dpo",
+      "direction"
+    ]
+  }
+]
