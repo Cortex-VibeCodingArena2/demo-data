@@ -1,12 +1,12 @@
 # demo-data
 
-Seule source de vérité de **Cortex Demo**, l'entreprise fictive de la démo, et scripts pour lancer toute la stack en local.
+Seule source de vérité d'**Ajna**, l'entreprise fictive de la démo, et scripts pour lancer toute la stack en local.
 
 ## Contenu
 
 | Fichier | Rôle | Lu par |
 |---|---|---|
-| `company.json` | Nom, domaine (`cortex-demo.fr`), domaines clients et partenaires | integration-service (filtre de pertinence), `scripts/dev-stack.sh` |
+| `company.json` | Nom, domaine (`ajna.fr`), domaines clients et partenaires | integration-service (filtre de pertinence), `scripts/dev-stack.sh` |
 | `personas.json` | Salariés : identifiant, nom, e-mail, rôle d'accès (`direction`, `finance`, `tech`, `dpo`), service, poste | authentication-service (comptes de démo), integration-service (boîtes simulées) |
 | `story/{gmail,drive,calendar}.json` | Histoire commune : mails, Docs et réunions partagés (trésorerie, facturation SEPA, RGPD…) avec les rôles autorisés | integration-service (faux Google, `npm run seed:google`) |
 | `mailboxes/<persona>.json` | Boîte Google de chaque salarié : mélange de travail et de vie privée, avec l'étiquette attendue (`truth`) pour évaluer le filtre | integration-service (faux Google, historique fictif, `npm run eval:mock`) |

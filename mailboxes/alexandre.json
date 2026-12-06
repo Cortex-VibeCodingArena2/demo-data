@@ -14,19 +14,19 @@
     },
     "organizer": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr",
-      "thomas@cortex-demo.fr",
-      "marc.lefevre@cortex-demo.fr",
-      "ines.bouaziz@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr",
-      "lea.marchand@cortex-demo.fr",
-      "nathan.roy@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr",
+      "thomas@ajna.fr",
+      "marc.lefevre@ajna.fr",
+      "ines.bouaziz@ajna.fr",
+      "hugo.petit@ajna.fr",
+      "lea.marchand@ajna.fr",
+      "nathan.roy@ajna.fr",
+      "sofia.nguyen@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "duration_min": 600,
     "location": "Annecy, salle côté jardin",
@@ -50,8 +50,8 @@
       "email": "elodie.brun@saoneventures.com"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr",
+      "alexandre@ajna.fr",
+      "claire@ajna.fr",
       "henri.coste@saoneventures.com"
     ],
     "duration_min": 75,
@@ -73,7 +73,7 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [
       "eric.bonnet@orange.fr"
@@ -97,11 +97,11 @@
     },
     "organizer": {
       "name": "Inès Bouaziz",
-      "email": "ines.bouaziz@cortex-demo.fr"
+      "email": "ines.bouaziz@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "lea.marchand@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "lea.marchand@ajna.fr"
     ],
     "duration_min": 520,
     "location": "Lyon Entreprendre, stand B14",
@@ -125,7 +125,7 @@
       "email": "etude@notaires-perrin.example"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "duration_min": 60,
@@ -147,12 +147,12 @@
     },
     "organizer": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "sofia.nguyen@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "duration_min": 105,
     "location": null,
@@ -173,7 +173,7 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [],
     "duration_min": 30,
@@ -195,10 +195,10 @@
     },
     "organizer": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "nora.oudot@gmail.com"
     ],
     "duration_min": 45,
@@ -220,7 +220,7 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [],
     "duration_min": 30,
@@ -242,11 +242,11 @@
     },
     "organizer": {
       "name": "Sofia Nguyen",
-      "email": "sofia.nguyen@cortex-demo.fr"
+      "email": "sofia.nguyen@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "duration_min": 30,
     "location": "Espace support",
@@ -267,13 +267,13 @@
     },
     "organizer": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "marc.lefevre@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "marc.lefevre@ajna.fr",
+      "hugo.petit@ajna.fr",
+      "sofia.nguyen@ajna.fr"
     ],
     "duration_min": 35,
     "location": "12 rue de la Charité, Lyon 2e",
@@ -294,11 +294,11 @@
     },
     "organizer": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "duration_min": 150,
     "location": "Devant chez Hugo, Lyon",
@@ -322,7 +322,7 @@
       "email": "julie.bonnet@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -350,7 +350,7 @@
       "email": "julie.bonnet@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -375,10 +375,10 @@
     },
     "from": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -403,13 +403,13 @@
     },
     "from": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "labels": [
       "INBOX",
@@ -433,10 +433,10 @@
     },
     "from": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -460,7 +460,7 @@
     },
     "mime": "sheet",
     "shared_with": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -479,11 +479,11 @@
     },
     "organizer": {
       "name": "Léa Marchand",
-      "email": "lea.marchand@cortex-demo.fr"
+      "email": "lea.marchand@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "ines.bouaziz@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "ines.bouaziz@ajna.fr"
     ],
     "duration_min": 25,
     "location": "Fleuriste, Lyon 2e",
@@ -504,14 +504,14 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "thomas@cortex-demo.fr",
-      "marc.lefevre@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "marc.lefevre@ajna.fr"
     ],
     "cc": [
-      "hugo.petit@cortex-demo.fr"
+      "hugo.petit@ajna.fr"
     ],
     "labels": [
       "SENT"
@@ -525,7 +525,7 @@
     "days_ago": 0,
     "hour": 11,
     "title": "Questions presse — Alexandre Bonnet",
-    "body": "Cortex Demo SAS : 18 personnes à Lyon, 12 rue de la Charité. Facturo centralise la facturation et les prélèvements SEPA pour les PME.\nExemple chiffré : attendre l’accord du client avant de citer ses volumes.\nAngle à préparer : le temps passé à retrouver un rejet quand le paiement et la facture sont séparés.",
+    "body": "Ajna SAS : 18 personnes à Lyon, 12 rue de la Charité. Facturo centralise la facturation et les prélèvements SEPA pour les PME.\nExemple chiffré : attendre l’accord du client avant de citer ses volumes.\nAngle à préparer : le temps passé à retrouver un rejet quand le paiement et la facture sont séparés.",
     "truth": {
       "label": "pro",
       "sensitive": false,
@@ -534,8 +534,8 @@
     },
     "mime": "doc",
     "shared_with": [
-      "ines.bouaziz@cortex-demo.fr",
-      "lea.marchand@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr",
+      "lea.marchand@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -554,10 +554,10 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [
-      "lea.marchand@cortex-demo.fr"
+      "lea.marchand@ajna.fr"
     ],
     "duration_min": 15,
     "location": null,
@@ -569,7 +569,7 @@
     "days_ago": 0,
     "hour": 10,
     "title": "Deux questions avant bouclage",
-    "body": "Pour notre papier Lyon Entreprendre, peux-tu confirmer que Cortex Demo SAS compte 18 personnes et que Facturo s’adresse d’abord aux PME ? On boucle mercredi matin.\nSolène",
+    "body": "Pour notre papier Lyon Entreprendre, peux-tu confirmer que Ajna SAS compte 18 personnes et que Facturo s’adresse d’abord aux PME ? On boucle mercredi matin.\nSolène",
     "truth": {
       "label": "pro",
       "sensitive": false,
@@ -581,7 +581,7 @@
       "email": "solene.perrat@lyon-economie.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -606,10 +606,10 @@
     },
     "from": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -633,10 +633,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -660,8 +660,8 @@
     },
     "mime": "doc",
     "shared_with": [
-      "thomas@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -683,7 +683,7 @@
       "email": "eric.bonnet@orange.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -711,7 +711,7 @@
       "email": "entrainement@lyontri.example"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 60,
     "location": "Piscine municipale, Lyon",
@@ -732,10 +732,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -759,13 +759,13 @@
     },
     "from": {
       "name": "Marc Lefèvre",
-      "email": "marc.lefevre@cortex-demo.fr"
+      "email": "marc.lefevre@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "thomas@cortex-demo.fr"
+      "thomas@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -788,11 +788,11 @@
     },
     "mime": "doc",
     "shared_with": [
-      "thomas@cortex-demo.fr",
-      "marc.lefevre@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "marc.lefevre@ajna.fr",
+      "hugo.petit@ajna.fr",
+      "sofia.nguyen@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -811,8 +811,8 @@
     },
     "mime": "doc",
     "shared_with": [
-      "lea.marchand@cortex-demo.fr",
-      "ines.bouaziz@cortex-demo.fr"
+      "lea.marchand@ajna.fr",
+      "ines.bouaziz@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -834,7 +834,7 @@
       "email": "solene.perrat@lyon-economie.example"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 25,
     "location": null,
@@ -858,7 +858,7 @@
       "email": "romain.dalle@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -885,8 +885,8 @@
       "email": "sophie@vidal-avocats.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "camille@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -911,10 +911,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -938,13 +938,13 @@
     },
     "from": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "thomas@cortex-demo.fr"
+      "thomas@ajna.fr"
     ],
     "labels": [
       "INBOX",
@@ -968,10 +968,10 @@
     },
     "organizer": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 25,
     "location": "Salle Saône",
@@ -992,10 +992,10 @@
     },
     "from": {
       "name": "Hugo Petit",
-      "email": "hugo.petit@cortex-demo.fr"
+      "email": "hugo.petit@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1015,12 +1015,12 @@
       "label": "pro",
       "sensitive": false,
       "difficulty": "hard",
-      "why": "Le CV est conservé pour le recrutement en cours chez Cortex."
+      "why": "Le CV est conservé pour le recrutement en cours chez Ajna."
     },
     "mime": "pdf",
     "shared_with": [
-      "camille@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "camille@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -1039,10 +1039,10 @@
     },
     "from": {
       "name": "Sofia Nguyen",
-      "email": "sofia.nguyen@cortex-demo.fr"
+      "email": "sofia.nguyen@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1069,7 +1069,7 @@
       "email": "julie.bonnet@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1113,10 +1113,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1143,7 +1143,7 @@
       "email": "secretariat@cabinet-roche.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1171,7 +1171,7 @@
       "email": "accueil@cabinet-laurent.example"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "duration_min": 25,
@@ -1196,7 +1196,7 @@
       "email": "ce2@ecole-jean-mace.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "cc": [],
@@ -1224,8 +1224,8 @@
       "email": "bast.sauzet@gmail.com"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "lea.marchand@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "lea.marchand@ajna.fr"
     ],
     "duration_min": 20,
     "location": null,
@@ -1246,10 +1246,10 @@
     },
     "from": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1276,10 +1276,10 @@
       "email": "elodie.brun@saoneventures.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -1292,7 +1292,7 @@
     "source": "drive",
     "days_ago": 2,
     "hour": 15,
-    "title": "Pack comité — Série A Cortex Demo",
+    "title": "Pack comité — Série A Ajna",
     "body": "Le comité Saône Ventures se tient dans trois semaines.\n\n1. Marché : facturation et recouvrement des PME, premiers signaux sur la distribution par les cabinets.\n2. Facturo : adoption de la vue des rejets, exemples anonymisés de Pain & Co et Fitlab.\n3. Cohortes : montrer les factures effectivement encaissées dans les 30 jours et préciser le mois de démarrage.\n4. Effectifs : 18 aujourd’hui. Phase 1, backend et support. Phase 2, vente indirecte lorsque l’activation cabinet atteint le seuil prévu.\n5. Risques à présenter : passation SEPA en cours, pilotage des coûts cloud et dépendance au calendrier de distribution.\n\nClaire actualise la trésorerie la veille du bouclage. Alexandre prend les références clients après accord des interlocuteurs.",
     "truth": {
       "label": "pro",
@@ -1302,7 +1302,7 @@
     },
     "mime": "doc",
     "shared_with": [
-      "claire@cortex-demo.fr",
+      "claire@ajna.fr",
       "elodie.brun@saoneventures.com"
     ],
     "shared_domain": false
@@ -1322,11 +1322,11 @@
     },
     "from": {
       "name": "Jira",
-      "email": "jira@cortex-demo.fr"
+      "email": "jira@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1352,10 +1352,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "sofia.nguyen@cortex-demo.fr"
+      "sofia.nguyen@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1379,7 +1379,7 @@
     },
     "mime": "doc",
     "shared_with": [
-      "camille@cortex-demo.fr",
+      "camille@ajna.fr",
       "sophie@vidal-avocats.fr"
     ],
     "shared_domain": false
@@ -1399,10 +1399,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1426,14 +1426,14 @@
     },
     "from": {
       "name": "Karim Haddad",
-      "email": "karim.haddad@cortex-demo.fr"
+      "email": "karim.haddad@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "claire@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "claire@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -1456,11 +1456,11 @@
     },
     "from": {
       "name": "Inès Bouaziz",
-      "email": "ines.bouaziz@cortex-demo.fr"
+      "email": "ines.bouaziz@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "lea.marchand@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "lea.marchand@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1504,10 +1504,10 @@
     },
     "from": {
       "name": "Marc Lefèvre",
-      "email": "marc.lefevre@cortex-demo.fr"
+      "email": "marc.lefevre@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1531,10 +1531,10 @@
     },
     "organizer": {
       "name": "Sofia Nguyen",
-      "email": "sofia.nguyen@cortex-demo.fr"
+      "email": "sofia.nguyen@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 20,
     "location": null,
@@ -1555,10 +1555,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1582,10 +1582,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "karim.haddad@cortex-demo.fr"
+      "karim.haddad@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1612,11 +1612,11 @@
       "email": "arthur.besson@paylinx.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "cc": [
-      "thomas@cortex-demo.fr"
+      "thomas@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -1639,7 +1639,7 @@
     },
     "mime": "doc",
     "shared_with": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -1661,7 +1661,7 @@
       "email": "paulgarnier.factures@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1685,10 +1685,10 @@
     },
     "organizer": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 20,
     "location": "Petite salle",
@@ -1709,10 +1709,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "karim.haddad@cortex-demo.fr"
+      "karim.haddad@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1736,9 +1736,9 @@
     },
     "mime": "sheet",
     "shared_with": [
-      "claire@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "claire@ajna.fr",
+      "karim.haddad@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -1760,8 +1760,8 @@
       "email": "sophie@vidal-avocats.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "camille@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1785,7 +1785,7 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "julie.bonnet@gmail.com"
@@ -1815,7 +1815,7 @@
       "email": "monique.bonnet@orange.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1843,7 +1843,7 @@
       "email": "benevoles@lyontri.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1868,7 +1868,7 @@
     },
     "mime": "sheet",
     "shared_with": [
-      "marc.lefevre@cortex-demo.fr"
+      "marc.lefevre@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -1890,8 +1890,8 @@
       "email": "sophie@vidal-avocats.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "camille@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1915,12 +1915,12 @@
     },
     "organizer": {
       "name": "Karim Haddad",
-      "email": "karim.haddad@cortex-demo.fr"
+      "email": "karim.haddad@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "duration_min": 30,
     "location": null,
@@ -1941,10 +1941,10 @@
     },
     "organizer": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 20,
     "location": "Salle Rhône",
@@ -1965,10 +1965,10 @@
     },
     "from": {
       "name": "Marc Lefèvre",
-      "email": "marc.lefevre@cortex-demo.fr"
+      "email": "marc.lefevre@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -1992,9 +1992,9 @@
     },
     "mime": "doc",
     "shared_with": [
-      "thomas@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "hugo.petit@ajna.fr",
+      "camille@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -2013,13 +2013,13 @@
     },
     "from": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2042,10 +2042,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2072,7 +2072,7 @@
       "email": "julie.bonnet@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2096,11 +2096,11 @@
     },
     "from": {
       "name": "Hugo Petit",
-      "email": "hugo.petit@cortex-demo.fr"
+      "email": "hugo.petit@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2146,10 +2146,10 @@
       "email": "bast.sauzet@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "lea.marchand@cortex-demo.fr"
+      "lea.marchand@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2172,11 +2172,11 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [
       "marc.dumas@garage-moreau.fr",
-      "hugo.petit@cortex-demo.fr"
+      "hugo.petit@ajna.fr"
     ],
     "duration_min": 25,
     "location": null,
@@ -2197,13 +2197,13 @@
     },
     "from": {
       "name": "Sofia Nguyen",
-      "email": "sofia.nguyen@cortex-demo.fr"
+      "email": "sofia.nguyen@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "thomas@cortex-demo.fr"
+      "thomas@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2226,11 +2226,11 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "ines.bouaziz@cortex-demo.fr",
-      "lea.marchand@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr",
+      "lea.marchand@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2254,10 +2254,10 @@
     },
     "from": {
       "name": "Inès Bouaziz",
-      "email": "ines.bouaziz@cortex-demo.fr"
+      "email": "ines.bouaziz@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2281,8 +2281,8 @@
     },
     "mime": "doc",
     "shared_with": [
-      "ines.bouaziz@cortex-demo.fr",
-      "lea.marchand@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr",
+      "lea.marchand@ajna.fr"
     ],
     "shared_domain": true
   },
@@ -2323,7 +2323,7 @@
       "email": "club@biscuiterie-cote.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2348,13 +2348,13 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "marc.dumas@garage-moreau.fr"
     ],
     "cc": [
-      "hugo.petit@cortex-demo.fr"
+      "hugo.petit@ajna.fr"
     ],
     "labels": [
       "SENT"
@@ -2377,10 +2377,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2407,7 +2407,7 @@
       "email": "automated@airbnb.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2435,7 +2435,7 @@
       "email": "cyril.vasseur@courtage-habitat.example"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "duration_min": 30,
@@ -2457,7 +2457,7 @@
     },
     "mime": "pdf",
     "shared_with": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -2466,7 +2466,7 @@
     "source": "gmail",
     "days_ago": 6,
     "hour": 16,
-    "title": "Attestation de domiciliation Cortex Demo",
+    "title": "Attestation de domiciliation Ajna",
     "body": "Le compte d’exploitation figurera sur l’attestation de demain sous le numéro fictif FR76 9999 9000 1200 0000 1842 592. Le second signataire peut valider dans son espace habituel.\nNadia",
     "truth": {
       "label": "pro",
@@ -2479,8 +2479,8 @@
       "email": "nadia.rolland@brhone.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2504,10 +2504,10 @@
     },
     "organizer": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "sophie@vidal-avocats.fr"
     ],
     "duration_min": 50,
@@ -2529,10 +2529,10 @@
     },
     "from": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2557,10 +2557,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "marc.lefevre@cortex-demo.fr"
+      "marc.lefevre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2601,13 +2601,13 @@
     },
     "from": {
       "name": "Amine Baral",
-      "email": "amine.baral@cortex-demo.fr"
+      "email": "amine.baral@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2630,14 +2630,14 @@
     },
     "from": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "sofia.nguyen@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "sofia.nguyen@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2663,7 +2663,7 @@
       "email": "monique.bonnet@orange.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "duration_min": 150,
@@ -2688,10 +2688,10 @@
       "email": "helene.vaudry@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2704,7 +2704,7 @@
     "source": "gmail",
     "days_ago": 7,
     "hour": 9,
-    "title": "Première semaine chez Cortex",
+    "title": "Première semaine chez Ajna",
     "body": "J’ai les accès dépôt, wiki et support en lecture. Mardi je fais la rotation d’observation avec Hugo. J’ai pris une petite correction sur les libellés de mandat pour apprendre le circuit de livraison.\nSofia",
     "truth": {
       "label": "pro",
@@ -2714,10 +2714,10 @@
     },
     "from": {
       "name": "Sofia Nguyen",
-      "email": "sofia.nguyen@cortex-demo.fr"
+      "email": "sofia.nguyen@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2741,10 +2741,10 @@
     },
     "mime": "doc",
     "shared_with": [
-      "thomas@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "sofia.nguyen@ajna.fr",
+      "hugo.petit@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "shared_domain": true
   },
@@ -2763,12 +2763,12 @@
     },
     "organizer": {
       "name": "Karim Haddad",
-      "email": "karim.haddad@cortex-demo.fr"
+      "email": "karim.haddad@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "thomas@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "thomas@ajna.fr",
+      "sofia.nguyen@ajna.fr"
     ],
     "duration_min": 55,
     "location": null,
@@ -2789,10 +2789,10 @@
     },
     "from": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2819,7 +2819,7 @@
       "email": "notification@vinted.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -2845,7 +2845,7 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [],
     "duration_min": 20,
@@ -2867,10 +2867,10 @@
     },
     "organizer": {
       "name": "Marc Lefèvre",
-      "email": "marc.lefevre@cortex-demo.fr"
+      "email": "marc.lefevre@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 15,
     "location": "En bas de chez Marc",
@@ -2891,13 +2891,13 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "thomas@cortex-demo.fr"
+      "thomas@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2923,8 +2923,8 @@
       "email": "laurent.colin@expertis-comptable.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "ines.bouaziz@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "ines.bouaziz@ajna.fr"
     ],
     "duration_min": 45,
     "location": null,
@@ -2945,13 +2945,13 @@
     },
     "from": {
       "name": "Hugo Petit",
-      "email": "hugo.petit@cortex-demo.fr"
+      "email": "hugo.petit@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -2977,8 +2977,8 @@
       "email": "exposants@lyon-entreprendre.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "ines.bouaziz@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "ines.bouaziz@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3004,8 +3004,8 @@
     },
     "mime": "doc",
     "shared_with": [
-      "camille@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "camille@ajna.fr",
+      "claire@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -3024,11 +3024,11 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [
       "lise.clement@maison-ardent.fr",
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "duration_min": 40,
     "location": null,
@@ -3049,13 +3049,13 @@
     },
     "from": {
       "name": "Léa Marchand",
-      "email": "lea.marchand@cortex-demo.fr"
+      "email": "lea.marchand@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -3078,10 +3078,10 @@
     },
     "from": {
       "name": "Léa Marchand",
-      "email": "lea.marchand@cortex-demo.fr"
+      "email": "lea.marchand@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3105,9 +3105,9 @@
     },
     "mime": "doc",
     "shared_with": [
-      "thomas@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "karim.haddad@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "shared_domain": true
   },
@@ -3126,10 +3126,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3153,10 +3153,10 @@
     },
     "organizer": {
       "name": "Hugo Petit",
-      "email": "hugo.petit@cortex-demo.fr"
+      "email": "hugo.petit@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "chloe.bernard@fitlab.fr"
     ],
     "duration_min": 20,
@@ -3178,14 +3178,14 @@
     },
     "from": {
       "name": "Hugo Petit",
-      "email": "hugo.petit@cortex-demo.fr"
+      "email": "hugo.petit@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "thomas@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -3211,10 +3211,10 @@
       "email": "chloe.bernard@fitlab.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "hugo.petit@cortex-demo.fr"
+      "hugo.petit@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -3240,7 +3240,7 @@
       "email": "secretariat@dr-menet.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3264,14 +3264,14 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "paulgarnier.factures@gmail.com",
       "chloe.bernard@fitlab.fr"
     ],
     "cc": [
-      "hugo.petit@cortex-demo.fr"
+      "hugo.petit@ajna.fr"
     ],
     "labels": [
       "SENT"
@@ -3294,8 +3294,8 @@
     },
     "mime": "doc",
     "shared_with": [
-      "ines.bouaziz@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -3317,8 +3317,8 @@
       "email": "status@paylinx.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3344,12 +3344,12 @@
     },
     "organizer": {
       "name": "Karim Haddad",
-      "email": "karim.haddad@cortex-demo.fr"
+      "email": "karim.haddad@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "thomas@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "thomas@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "duration_min": 45,
     "location": null,
@@ -3373,7 +3373,7 @@
       "email": "news@decathlon.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3398,10 +3398,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "lea.marchand@cortex-demo.fr"
+      "lea.marchand@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3444,10 +3444,10 @@
     },
     "organizer": {
       "name": "Karim Haddad",
-      "email": "karim.haddad@cortex-demo.fr"
+      "email": "karim.haddad@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 15,
     "location": "12 rue de la Charité, Lyon 2e",
@@ -3468,7 +3468,7 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [],
     "duration_min": 30,
@@ -3493,10 +3493,10 @@
       "email": "nora.oudot@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -3519,13 +3519,13 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "cc": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "labels": [
       "SENT"
@@ -3548,10 +3548,10 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "duration_min": 15,
     "location": "Bureau de Claire",
@@ -3572,13 +3572,13 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "lise.clement@maison-ardent.fr"
     ],
     "cc": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "labels": [
       "SENT"
@@ -3604,7 +3604,7 @@
       "email": "messagerie@creditmutuel.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3629,7 +3629,7 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "etude@notaires-perrin.example"
@@ -3661,7 +3661,7 @@
       "email": "direction@ecole-jean-mace.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "cc": [],
@@ -3707,7 +3707,7 @@
       "email": "julie.bonnet@gmail.com"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "duration_min": 35,
     "location": null,
@@ -3731,10 +3731,10 @@
       "email": "claire.mougin@painandco.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "hugo.petit@cortex-demo.fr"
+      "hugo.petit@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -3757,13 +3757,13 @@
     },
     "from": {
       "name": "Léa Marchand",
-      "email": "lea.marchand@cortex-demo.fr"
+      "email": "lea.marchand@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -3786,8 +3786,8 @@
     },
     "mime": "doc",
     "shared_with": [
-      "camille@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "camille@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -3806,12 +3806,12 @@
     },
     "organizer": {
       "name": "Inès Bouaziz",
-      "email": "ines.bouaziz@cortex-demo.fr"
+      "email": "ines.bouaziz@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "paulgarnier.factures@gmail.com",
-      "hugo.petit@cortex-demo.fr"
+      "hugo.petit@ajna.fr"
     ],
     "duration_min": 35,
     "location": null,
@@ -3822,7 +3822,7 @@
     "source": "gmail",
     "days_ago": 12,
     "hour": 9,
-    "title": "[cortex-demo/facturo] Review requested on #426",
+    "title": "[ajna/facturo] Review requested on #426",
     "body": "Thomas requested your review for changes to the release approval rules. Commit 6fa2d10 passed all required checks.",
     "truth": {
       "label": "pro",
@@ -3835,7 +3835,7 @@
       "email": "notifications@github.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3864,8 +3864,8 @@
       "email": "henri.coste@saoneventures.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3892,7 +3892,7 @@
       "email": "monique.bonnet@orange.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "cc": [],
@@ -3921,10 +3921,10 @@
       "email": "lise.clement@maison-ardent.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -3947,11 +3947,11 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "claire@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "claire@ajna.fr",
+      "camille@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -3966,7 +3966,7 @@
     "days_ago": 13,
     "hour": 12,
     "title": "Le dossier pour Nadia",
-    "body": "Apporter les derniers comptes annuels et le détail des droits de signature. Nadia veut aussi les volumes de prélèvement depuis janvier et le calendrier de financement. Référence portefeuille : Cortex Demo SAS.",
+    "body": "Apporter les derniers comptes annuels et le détail des droits de signature. Nadia veut aussi les volumes de prélèvement depuis janvier et le calendrier de financement. Référence portefeuille : Ajna SAS.",
     "truth": {
       "label": "pro",
       "sensitive": false,
@@ -3976,7 +3976,7 @@
     "mime": "pdf",
     "shared_with": [
       "nadia.rolland@brhone.fr",
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -3991,15 +3991,15 @@
       "label": "pro",
       "sensitive": true,
       "difficulty": "hard",
-      "why": "Le rendez-vous bancaire porte sur un IBAN de Cortex."
+      "why": "Le rendez-vous bancaire porte sur un IBAN d'Ajna."
     },
     "organizer": {
       "name": "Nadia Rolland",
       "email": "nadia.rolland@brhone.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "duration_min": 25,
     "location": null,
@@ -4042,7 +4042,7 @@
       "email": "automated@airbnb.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4070,7 +4070,7 @@
       "email": "notification@vinted.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4096,14 +4096,14 @@
     },
     "from": {
       "name": "Thomas",
-      "email": "thomas@cortex-demo.fr"
+      "email": "thomas@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "karim.haddad@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr"
+      "karim.haddad@ajna.fr",
+      "sofia.nguyen@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -4126,13 +4126,13 @@
     },
     "from": {
       "name": "Nathan Roy",
-      "email": "nathan.roy@cortex-demo.fr"
+      "email": "nathan.roy@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "thomas@cortex-demo.fr"
+      "thomas@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -4155,11 +4155,11 @@
     },
     "organizer": {
       "name": "Claire",
-      "email": "claire@cortex-demo.fr"
+      "email": "claire@ajna.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "camille@ajna.fr"
     ],
     "duration_min": 30,
     "location": "Salle Rhône",
@@ -4183,8 +4183,8 @@
       "email": "notifications@scaleway.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4200,7 +4200,7 @@
     "days_ago": 15,
     "hour": 12,
     "title": "Votre facture de novembre est disponible",
-    "body": "Facture SCW-DEMO-1138, total TTC 3 628,80 €. Les consommations et taxes sont détaillées dans votre console. Référence de compte CORTEX-PROD.",
+    "body": "Facture SCW-DEMO-1138, total TTC 3 628,80 €. Les consommations et taxes sont détaillées dans votre console. Référence de compte AJNA-PROD.",
     "truth": {
       "label": "pro",
       "sensitive": false,
@@ -4212,9 +4212,9 @@
       "email": "billing@scaleway.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4242,8 +4242,8 @@
       "email": "partenaires@paylinx.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "ines.bouaziz@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "ines.bouaziz@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4271,7 +4271,7 @@
       "email": "entrainement@lyontri.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4313,9 +4313,9 @@
     },
     "mime": "doc",
     "shared_with": [
-      "thomas@cortex-demo.fr",
-      "sofia.nguyen@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "thomas@ajna.fr",
+      "sofia.nguyen@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -4334,10 +4334,10 @@
     },
     "from": {
       "name": "Karim Haddad",
-      "email": "karim.haddad@cortex-demo.fr"
+      "email": "karim.haddad@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4361,10 +4361,10 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4379,7 +4379,7 @@
     "days_ago": 17,
     "hour": 11,
     "title": "Je t’envoie ça en bleu",
-    "body": "Le papier sort jeudi, avec les deux chiffres de Cortex Demo et une citation sur le paiement des PME. Peux-tu relire le PDF avant 18 h ? Le bleu indique tes citations.\nAntoine",
+    "body": "Le papier sort jeudi, avec les deux chiffres d'Ajna et une citation sur le paiement des PME. Peux-tu relire le PDF avant 18 h ? Le bleu indique tes citations.\nAntoine",
     "truth": {
       "label": "pro",
       "sensitive": false,
@@ -4391,7 +4391,7 @@
       "email": "antoine.joly@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4405,7 +4405,7 @@
     "source": "gmail",
     "days_ago": 17,
     "hour": 10,
-    "title": "[cortex-demo/facturo] PostgreSQL 17 in CI (#418)",
+    "title": "[ajna/facturo] PostgreSQL 17 in CI (#418)",
     "body": "Sofia Nguyen requested review from thomas-dev. The integration jobs passed on the new image. One remaining check covers the production extension list.",
     "truth": {
       "label": "pro",
@@ -4418,7 +4418,7 @@
       "email": "notifications@github.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4446,7 +4446,7 @@
       "email": "notifications@strava.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4461,7 +4461,7 @@
     "source": "gmail",
     "days_ago": 18,
     "hour": 9,
-    "title": "Premier échange Cortex Demo",
+    "title": "Premier échange Ajna",
     "body": "Bonjour Nora, Camille m’a transmis ton CV. On cherche une personne pour renforcer le backend Facturo et partager l’astreinte avec trois développeurs. Ça te dit de parler du poste mercredi ?",
     "truth": {
       "label": "pro",
@@ -4471,13 +4471,13 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "nora.oudot@gmail.com"
     ],
     "cc": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "labels": [
       "SENT"
@@ -4500,8 +4500,8 @@
     },
     "mime": "sheet",
     "shared_with": [
-      "lea.marchand@cortex-demo.fr",
-      "ines.bouaziz@cortex-demo.fr"
+      "lea.marchand@ajna.fr",
+      "ines.bouaziz@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -4520,10 +4520,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4547,10 +4547,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4574,8 +4574,8 @@
     },
     "mime": "sheet",
     "shared_with": [
-      "claire@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "claire@ajna.fr",
+      "camille@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -4597,7 +4597,7 @@
       "email": "etude@notaires-perrin.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "cc": [],
@@ -4625,10 +4625,10 @@
       "email": "laurent.colin@expertis-comptable.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "labels": [
       "INBOX"
@@ -4654,7 +4654,7 @@
       "email": "eric.bonnet@orange.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4681,7 +4681,7 @@
       "email": "cyril.vasseur@courtage-habitat.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
+      "alexandre@ajna.fr",
       "julie.bonnet@gmail.com"
     ],
     "cc": [],
@@ -4709,8 +4709,8 @@
       "email": "aurore@lac-atelier.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "camille@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4734,8 +4734,8 @@
     },
     "mime": "sheet",
     "shared_with": [
-      "ines.bouaziz@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -4757,7 +4757,7 @@
       "email": "cyril.vasseur@courtage-habitat.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4784,8 +4784,8 @@
       "email": "robot@paie-pro.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4813,7 +4813,7 @@
       "email": "notification@leboncoin.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4858,8 +4858,8 @@
       "email": "billing@paylinx.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4887,8 +4887,8 @@
       "email": "sophie@vidal-avocats.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "camille@ajna.fr"
     ],
     "duration_min": 30,
     "location": null,
@@ -4909,7 +4909,7 @@
     },
     "mime": "pdf",
     "shared_with": [
-      "claire@cortex-demo.fr"
+      "claire@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -4931,7 +4931,7 @@
       "email": "notifications@doctolib.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4956,10 +4956,10 @@
     },
     "from": {
       "name": "Nathan Roy",
-      "email": "nathan.roy@cortex-demo.fr"
+      "email": "nathan.roy@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -4983,13 +4983,13 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "laurent.colin@expertis-comptable.fr"
     ],
     "cc": [
-      "ines.bouaziz@cortex-demo.fr"
+      "ines.bouaziz@ajna.fr"
     ],
     "labels": [
       "SENT"
@@ -5015,8 +5015,8 @@
       "email": "missions@audilor.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5043,8 +5043,8 @@
       "email": "emilie.fabre@audilor.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5068,11 +5068,11 @@
     },
     "from": {
       "name": "Jira",
-      "email": "jira@cortex-demo.fr"
+      "email": "jira@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "hugo.petit@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "hugo.petit@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5117,8 +5117,8 @@
       "email": "emilie.fabre@audilor.fr"
     },
     "attendees": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "duration_min": 45,
     "location": null,
@@ -5142,7 +5142,7 @@
       "email": "lettre@b2b-hebdo.example"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5167,8 +5167,8 @@
     },
     "mime": "pdf",
     "shared_with": [
-      "claire@cortex-demo.fr",
-      "karim.haddad@cortex-demo.fr"
+      "claire@ajna.fr",
+      "karim.haddad@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -5190,7 +5190,7 @@
       "email": "notifications@strava.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5215,7 +5215,7 @@
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [],
     "duration_min": 25,
@@ -5237,7 +5237,7 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "elodie.brun@saoneventures.com"
@@ -5267,7 +5267,7 @@
       "email": "julie.bonnet@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5292,7 +5292,7 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
       "etude@notaires-perrin.example"
@@ -5321,7 +5321,7 @@
     },
     "mime": "doc",
     "shared_with": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -5343,8 +5343,8 @@
       "email": "lettre@audilor.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5389,8 +5389,8 @@
       "email": "nadia.rolland@brhone.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr",
-      "claire@cortex-demo.fr"
+      "alexandre@ajna.fr",
+      "claire@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5417,7 +5417,7 @@
       "email": "n.duret@gmail.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5437,16 +5437,16 @@
       "label": "pro",
       "sensitive": false,
       "difficulty": "easy",
-      "why": "Le rendez-vous relève de la gouvernance de Cortex Demo."
+      "why": "Le rendez-vous relève de la gouvernance d'Ajna."
     },
     "organizer": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "attendees": [
-      "claire@cortex-demo.fr",
-      "thomas@cortex-demo.fr",
-      "camille@cortex-demo.fr"
+      "claire@ajna.fr",
+      "thomas@ajna.fr",
+      "camille@ajna.fr"
     ],
     "duration_min": 90,
     "location": "12 rue de la Charité, Lyon 2e",
@@ -5470,7 +5470,7 @@
       "email": "confirmation@sncf-connect.com"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5491,12 +5491,12 @@
       "label": "pro",
       "sensitive": false,
       "difficulty": "easy",
-      "why": "Le relevé consigne les décisions du conseil de Cortex."
+      "why": "Le relevé consigne les décisions du conseil d'Ajna."
     },
     "mime": "doc",
     "shared_with": [
-      "claire@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "claire@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -5518,7 +5518,7 @@
       "email": "ne-pas-repondre@dgfip.finances.gouv.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5543,11 +5543,11 @@
     },
     "from": {
       "name": "Alexandre Bonnet",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "claire@cortex-demo.fr",
-      "thomas@cortex-demo.fr"
+      "claire@ajna.fr",
+      "thomas@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5572,10 +5572,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5598,10 +5598,10 @@
     },
     "from": {
       "name": "Alexandre",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5624,7 +5624,7 @@
     },
     "mime": "doc",
     "shared_with": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -5644,7 +5644,7 @@
     },
     "mime": "sheet",
     "shared_with": [
-      "camille@cortex-demo.fr"
+      "camille@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -5667,7 +5667,7 @@
       "email": "claire.vidal@vidal-avocats.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5690,7 +5690,7 @@
     },
     "mime": "pdf",
     "shared_with": [
-      "marc.lefevre@cortex-demo.fr"
+      "marc.lefevre@ajna.fr"
     ],
     "shared_domain": false
   },
@@ -5709,10 +5709,10 @@
     },
     "from": {
       "name": "Camille",
-      "email": "camille@cortex-demo.fr"
+      "email": "camille@ajna.fr"
     },
     "to": [
-      "alexandre@cortex-demo.fr"
+      "alexandre@ajna.fr"
     ],
     "cc": [],
     "labels": [
@@ -5734,10 +5734,10 @@
     },
     "from": {
       "name": "Alexandre",
-      "email": "alexandre@cortex-demo.fr"
+      "email": "alexandre@ajna.fr"
     },
     "to": [
-      "equipe@cortex-demo.fr"
+      "equipe@ajna.fr"
     ],
     "cc": [],
     "labels": [

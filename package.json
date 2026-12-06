@@ -2,7 +2,7 @@
   "name": "@cortex/demo-data",
   "version": "1.0.0",
   "private": true,
-  "description": "Source de vérité de l'entreprise fictive Cortex Demo et scripts de lancement de la stack locale.",
+  "description": "Source de vérité de l'entreprise fictive Ajna et scripts de lancement de la stack locale.",
   "type": "module",
   "scripts": {
     "test": "node scripts/validate.mjs",
