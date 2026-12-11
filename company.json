@@ -1,6 +1,6 @@
 {
-  "name": "Cortex Demo",
-  "domain": "cortex-demo.fr",
+  "name": "Ajna",
+  "domain": "ajna.fr",
   "description": "Start-up SaaS fictive de facturation (prélèvements SEPA) d'une quinzaine de personnes, à Lyon.",
   "partner_domains": [
     "painandco.fr", "garage-moreau.fr", "fitlab.fr", "expertis-comptable.fr", "maison-ardent.fr",

@@ -1,7 +1,7 @@
 [
-  { "id": "alexandre", "first_name": "Alexandre", "name": "Alexandre", "email": "alexandre@cortex-demo.fr", "role": "direction", "service": "Direction", "job_title": "CEO & co-fondateur" },
-  { "id": "claire", "first_name": "Claire", "name": "Claire Laurent", "email": "claire@cortex-demo.fr", "role": "finance", "service": "Finance", "job_title": "Directrice financière" },
-  { "id": "thomas", "first_name": "Thomas", "name": "Thomas Bernard", "email": "thomas@cortex-demo.fr", "role": "tech", "service": "Tech", "job_title": "Lead Engineering" },
-  { "id": "camille", "first_name": "Camille", "name": "Camille Petit", "email": "camille@cortex-demo.fr", "role": "dpo", "service": "RH / DPO", "job_title": "DPO & People Ops" },
-  { "id": "marc", "first_name": "Marc", "name": "Marc Lefèvre", "email": "marc.lefevre@cortex-demo.fr", "role": "tech", "service": "Tech", "job_title": "Staff Backend Engineer, seul référent facturation SEPA" }
+  { "id": "alexandre", "first_name": "Alexandre", "name": "Alexandre", "email": "alexandre@ajna.fr", "role": "direction", "service": "Direction", "job_title": "CEO & co-fondateur" },
+  { "id": "claire", "first_name": "Claire", "name": "Claire Laurent", "email": "claire@ajna.fr", "role": "finance", "service": "Finance", "job_title": "Directrice financière" },
+  { "id": "thomas", "first_name": "Thomas", "name": "Thomas Bernard", "email": "thomas@ajna.fr", "role": "tech", "service": "Tech", "job_title": "Lead Engineering" },
+  { "id": "camille", "first_name": "Camille", "name": "Camille Petit", "email": "camille@ajna.fr", "role": "dpo", "service": "RH / DPO", "job_title": "DPO & People Ops" },
+  { "id": "marc", "first_name": "Marc", "name": "Marc Lefèvre", "email": "marc.lefevre@ajna.fr", "role": "tech", "service": "Tech", "job_title": "Staff Backend Engineer, seul référent facturation SEPA" }
 ]

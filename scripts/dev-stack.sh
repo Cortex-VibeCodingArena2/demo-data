@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Lance toute la stack Cortex en local, branchée sur l'entreprise fictive de ce repo (demo-data).
+# Lance toute la stack Ajna en local, branchée sur l'entreprise fictive de ce repo (demo-data).
 # Les repos des services sont clonés à côté de demo-data (même dossier parent) : Postgres (auth), auth :3001, integration :3002,
 # core :3003, gateway :8080, front :3000. Logs dans scripts/logs. Ctrl+C arrête tout.
 # Les secrets d'API (clé Mistral, INTERNAL_TOKEN) viennent de Doppler (config dev_personal) ;
