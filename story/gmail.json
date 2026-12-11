@@ -74,5 +74,173 @@
     "metadata": {
       "topic": "RGPD"
     }
+  },
+  {
+    "id": "bdc-4200-demande",
+    "days_ago": 3,
+    "from": "camille",
+    "to": [
+      "claire",
+      "alexandre"
+    ],
+    "title": "Validation BDC-2026-041 — Studio Lumière Conseil (4 200 € HT)",
+    "content": "Bonjour Claire, bonjour Alexandre,\n\nJe soumets à votre double validation écrite le bon de commande BDC-2026-041 préparé avec Finance, d'un montant de 4 200 € HT auprès de Studio Lumière Conseil (devis DEV-2026-184 pour la refonte de la plaquette commerciale et du kit salon).\nLe montant dépassant le seuil de 2 500 € HT, nous attendons vos deux validations écrites avant de transmettre le bon de commande au fournisseur.\n\nCamille Petit (People Ops)",
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "thread_id": "mock-thread-bdc-4200",
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "po_number": "BDC-2026-041",
+      "amount_ht_eur": 4200
+    }
+  },
+  {
+    "id": "bdc-4200-validation-claire",
+    "days_ago": 3,
+    "from": "claire",
+    "to": [
+      "camille",
+      "alexandre"
+    ],
+    "title": "Re: Validation BDC-2026-041 — Studio Lumière Conseil (4 200 € HT)",
+    "content": "Bonjour Camille, bonjour Alexandre,\n\nDevis conforme au budget marketing T1 et références vérifiées : bon pour accord écrit côté Finance pour le bon de commande BDC-2026-041 (4 200 € HT) au profit de Studio Lumière Conseil.\nAlexandre, je te laisse confirmer la seconde validation écrite avant l'envoi au fournisseur.\n\nClaire Laurent (Finance)",
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "thread_id": "mock-thread-bdc-4200",
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "po_number": "BDC-2026-041",
+      "amount_ht_eur": 4200
+    }
+  },
+  {
+    "id": "bdc-4200-validation-alexandre",
+    "days_ago": 3,
+    "from": "alexandre",
+    "to": [
+      "camille",
+      "claire"
+    ],
+    "title": "Re: Validation BDC-2026-041 — Studio Lumière Conseil (4 200 € HT)",
+    "content": "Bonjour à toutes les deux,\n\nBon pour accord écrit côté Direction pour le bon de commande BDC-2026-041 de 4 200 € HT auprès de Studio Lumière Conseil.\nLa double validation écrite est complète : Claire, tu peux maintenant envoyer le bon de commande au fournisseur.\n\nAlexandre",
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "thread_id": "mock-thread-bdc-4200",
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "po_number": "BDC-2026-041",
+      "amount_ht_eur": 4200
+    }
+  },
+  {
+    "id": "bdc-6800-envoi",
+    "days_ago": 2,
+    "from": "claire",
+    "to": [
+      "alexandre"
+    ],
+    "title": "TR: Bon de commande BDC-2026-044 — NovaPrint Lyon (6 800 € HT)",
+    "content": "Pour suivi Direction — copie du bon de commande transmis à Hélène Roche (h.roche@novaprint-lyon.example) :\n\nBonjour Hélène,\n\nVeuillez trouver ci-joint notre bon de commande BDC-2026-044 d'un montant de 6 800 € HT correspondant à votre devis NP-2026-312 (supports PLV et coffrets salon).\nVous pouvez lancer la fabrication dès aujourd'hui afin de tenir la livraison de la semaine prochaine.\n\nBien cordialement,\nClaire Laurent — Finance, Cortex Demo",
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "thread_id": "mock-thread-bdc-6800",
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "po_number": "BDC-2026-044",
+      "amount_ht_eur": 6800
+    }
+  },
+  {
+    "id": "bdc-6800-accord-oral",
+    "days_ago": 2,
+    "from": "claire",
+    "to": [
+      "alexandre"
+    ],
+    "title": "Re: Bon de commande BDC-2026-044 — NovaPrint Lyon (6 800 € HT)",
+    "content": "Bonjour Alexandre,\n\nPour suivi sur les achats de la semaine, j'ai envoyé le bon de commande BDC-2026-044 de 6 800 € HT à NovaPrint Lyon en début d'après-midi pour sécuriser leur créneau d'impression.\nJe n'ai pas attendu ta validation écrite : on s'est croisés ce matin à la machine à café et tu m'as dit OK à l'oral, donc j'ai préféré faire partir le bon de commande tout de suite vu l'échéance.\n\nClaire Laurent (Finance)",
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "thread_id": "mock-thread-bdc-6800",
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "po_number": "BDC-2026-044",
+      "amount_ht_eur": 6800
+    }
+  },
+  {
+    "id": "rib-fournisseur-demande",
+    "days_ago": 1,
+    "from": "claire",
+    "to": [
+      "alexandre"
+    ],
+    "title": "TR: Changement de coordonnées bancaires — Facture FAC-2026-1182 (Aurel Maintenance IT)",
+    "content": "Message reçu de Sandrine Bonnet (comptabilite@aurel-maintenance.example) :\n\nBonjour Claire,\n\nSuite à un changement d'établissement bancaire, merci de bien vouloir mettre à jour notre RIB fournisseur pour le règlement de la facture FAC-2026-1182 d'un montant de 1 950 € HT (contrat de maintenance postes et réseau).\n\nNouvel IBAN (extrait) : FR76 •••• 4821 — Banque Régionale de l'Est.\nPouvez-vous enregistrer ce nouveau compte et déclencher le virement aujourd'hui afin d'éviter tout décalage de trésorerie ?\n\nCordialement,\nSandrine Bonnet\nComptabilité — Aurel Maintenance IT",
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "thread_id": "mock-thread-rib-aurel",
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "invoice_number": "FAC-2026-1182",
+      "amount_ht_eur": 1950
+    }
+  },
+  {
+    "id": "rib-fournisseur-virement",
+    "days_ago": 1,
+    "from": "claire",
+    "to": [
+      "alexandre"
+    ],
+    "title": "Re: Changement de coordonnées bancaires — Facture FAC-2026-1182 (Aurel Maintenance IT)",
+    "content": "Bonjour Alexandre,\n\nPour suivi sur le règlement d'Aurel Maintenance IT : j'ai mis à jour leur RIB fournisseur avec le nouveau compte FR76 •••• 4821 dans notre interface bancaire et je viens de lancer le virement de 1 950 € HT ce jour pour la facture FAC-2026-1182 (confirmation envoyée à Sandrine Bonnet sur comptabilite@aurel-maintenance.example).\nJe n'ai pas fait de contre-appel téléphonique comme son message provenait de leur adresse comptabilité habituelle et que l'échéance tombait aujourd'hui.\n\nClaire Laurent (Finance)",
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "thread_id": "mock-thread-rib-aurel",
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "invoice_number": "FAC-2026-1182",
+      "amount_ht_eur": 1950
+    }
+  },
+  {
+    "id": "sepa-hotfix-sans-revue",
+    "days_ago": 1,
+    "from": "marc",
+    "to": [
+      "thomas"
+    ],
+    "title": "Correctif poussé en prod sur la facturation SEPA",
+    "content": "Thomas,\n\nPour info, un lot de prélèvements SEPA bloquait sur le service de facturation en fin d'après-midi.\nJ'ai poussé un correctif directement en production sur la facturation ce vendredi soir à 19 h 15 sans attendre la relecture, c'était urgent pour ne pas manquer la fenêtre d'exécution bancaire.\n\nJe préparerai la note de suivi lundi matin si les lots passent normalement ce week-end.\n\nMarc Lefèvre",
+    "read_roles": [
+      "tech",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Facturation SEPA",
+      "process": "Déploiement & continuité de la passerelle SEPA"
+    }
   }
 ]

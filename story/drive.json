@@ -94,5 +94,25 @@
       "topic": "Facturation SEPA",
       "ticket_id": "TECH-042"
     }
+  },
+  {
+    "id": "procedure-achats-fournisseurs",
+    "days_ago": 6,
+    "owner": "claire",
+    "title": "Procédure — achats et règlements fournisseurs",
+    "content": "Note interne Finance — Validation des factures & achats fournisseurs\nRédactrice : Claire Laurent (Directrice financière) · Applicable à tous les services\n\nDéclencheur\nToute demande d'achat de bien, licence ou prestation externe, toute réception de facture fournisseur ou toute demande de modification des coordonnées bancaires (RIB) d'un fournisseur.\n\nÉtapes du processus\n1. Demande d'achat : le demandeur formalise par écrit l'objet de la dépense, le montant estimé HT, l'échéance souhaitée et le centre de coûts auprès du pôle Finance (Claire Laurent).\n2. Devis fournisseur : collecte d'au moins un devis détaillé (deux devis comparatifs au-delà de 5 000 € HT) mentionnant la raison sociale, les prestations et le montant HT/TTC.\n3. Bon de commande : le pôle Finance établit un bon de commande numéroté (BDC-AAAA-NNN) adossé au devis retenu. Aucun bon de commande ne doit être envoyé au fournisseur avant validation.\n4. Validation avant envoi : jusqu'à 2 500 € HT, validation écrite simple de Claire Laurent (Finance). Au-delà de 2 500 € HT, aucun bon de commande ou règlement ne peut être envoyé sans double validation écrite préalable : d'abord par Claire Laurent (Finance), puis par Alexandre (Direction). Un accord oral ne constitue jamais une validation.\n5. Réception : à la livraison ou à la fin de la prestation, le demandeur confirme par écrit la conformité du service fait (bon de livraison ou validation métier).\n6. Rapprochement facture : la comptabilité réalise un contrôle trois voies entre la facture reçue, le bon de commande validé et la preuve de réception. Tout écart de montant ou de périmètre suspend la mise en paiement jusqu'à régularisation écrite.\n7. Règlement : une fois la facture rapprochée, le virement est saisi sur le RIB fournisseur vérifié et exécuté à l'échéance contractuelle (avec double validation écrite pour tout règlement supérieur à 2 500 € HT).\n\nRègle impérative — Changement de RIB fournisseur\nToute modification de RIB fournisseur doit faire l'objet d'un contre-appel téléphonique enregistré auprès du fournisseur, en utilisant exclusivement un numéro déjà connu et indépendant du message reçu (contrat initial ou standard officiel).\nLe contre-appel est consigné par écrit dans la fiche fournisseur (date, heure, interlocuteur joint, confirmation des 4 derniers chiffres de l'IBAN, ex. FR76 •••• 4821) avant toute mise à jour bancaire et avant le lancement d'un virement.\n\nExceptions et dérogations\n- Dépenses récurrentes sous contrat-cadre approuvé (loyer, hébergement cloud dans l'enveloppe votée, cotisations sociales et fiscales) : dispensées de bon de commande mensuel, mais soumises au rapprochement facture et au contrôle RIB.\n- Absence de Claire Laurent : Alexandre assure la validation jusqu'à 2 500 € HT ; au-delà de 2 500 € HT, la double validation écrite reste obligatoire avec un suppléant désigné par écrit.\n- Aucune exception ni urgence ne permet de déroger au contre-appel enregistré lors d'un changement de RIB fournisseur.",
+    "visibility": "domain",
+    "shared_with": [
+      "alexandre"
+    ],
+    "read_roles": [
+      "finance",
+      "direction"
+    ],
+    "metadata": {
+      "topic": "Achats fournisseurs",
+      "process": "Validation des factures & achats fournisseurs",
+      "version": "2.1"
+    }
   }
 ]
